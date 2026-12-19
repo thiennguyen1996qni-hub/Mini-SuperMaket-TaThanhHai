@@ -1,0 +1,7 @@
+SELECT TOP (1000) [ProductId]
+      ,[Barcode]
+      ,[ProductName]
+      ,[Price]
+      ,[StockQuantity]
+      ,[CategoryId]
+  FROM [TaThanhHaiMiniSupermarketDb].[dbo].[Products]

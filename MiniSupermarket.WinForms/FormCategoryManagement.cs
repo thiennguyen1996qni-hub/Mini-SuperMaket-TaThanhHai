@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Net.Http;
 using System.Net.Http.Headers;
 using System.Net.Http.Json;
+using System.Text.Json;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
@@ -35,9 +36,16 @@ namespace MiniSupermarket.WinForms
             return client;
         }
 
-        // Sự kiện Form vừa bật lên: Tự động tải dữ liệu từ API lên bảng
+        // Sự kiện Form vừa bật lên: Phân quyền giao diện & tự động tải dữ liệu từ API lên bảng
         private async void FormCategoryManagement_Load(object sender, EventArgs e)
         {
+            // Phân quyền giao diện: Chỉ Admin mới được phép thao tác nút Xóa nhóm hàng
+            if (SessionManager.CurrentRole != "Admin")
+            {
+                btnDelete.Enabled = false;
+                btnDelete.Text = "Xóa (Chỉ Admin)";
+            }
+
             if (!string.IsNullOrEmpty(SessionManager.CurrentRole))
             {
                 this.Text = $"Quản lý Nhóm hàng - Quyền hiện tại: {SessionManager.CurrentRole}";
@@ -99,7 +107,8 @@ namespace MiniSupermarket.WinForms
                 }
                 else
                 {
-                    MessageBox.Show($"Thêm mới thất bại! (Mã lỗi: {(int)response.StatusCode})", "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                    string errorDetail = await ExtractErrorMessageAsync(response);
+                    MessageBox.Show("Thêm mới thất bại!\n" + errorDetail, "Lỗi dữ liệu", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 }
             }
             catch (Exception ex)
@@ -137,7 +146,8 @@ namespace MiniSupermarket.WinForms
                 }
                 else
                 {
-                    MessageBox.Show($"Cập nhật thất bại! (Mã lỗi: {(int)response.StatusCode})", "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                    string errorDetail = await ExtractErrorMessageAsync(response);
+                    MessageBox.Show("Cập nhật thất bại!\n" + errorDetail, "Lỗi dữ liệu", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 }
             }
             catch (Exception ex)
@@ -168,6 +178,10 @@ namespace MiniSupermarket.WinForms
                         MessageBox.Show("Xóa thành công!", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Information);
                         await LoadDataAsync();
                         ClearInputs();
+                    }
+                    else if (response.StatusCode == System.Net.HttpStatusCode.Forbidden)
+                    {
+                        MessageBox.Show("Bạn không có quyền xóa nhóm hàng! Chỉ Admin mới được phép thực hiện thao tác này.", "Từ chối truy cập (403)", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                     }
                     else
                     {
@@ -201,6 +215,47 @@ namespace MiniSupermarket.WinForms
             {
                 MessageBox.Show("Không tìm thấy kết quả phù hợp!", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Information);
             }
+        }
+
+        // Hàm phụ trợ: Đọc thông báo lỗi chi tiết (Data Annotations Validation 400) từ Backend
+        private static async Task<string> ExtractErrorMessageAsync(HttpResponseMessage response)
+        {
+            var body = await response.Content.ReadAsStringAsync();
+            if (string.IsNullOrWhiteSpace(body))
+                return $"Mã lỗi HTTP: {(int)response.StatusCode}";
+
+            try
+            {
+                using var doc = JsonDocument.Parse(body);
+                if (doc.RootElement.TryGetProperty("errors", out var errors) && errors.ValueKind == JsonValueKind.Object)
+                {
+                    var messages = new List<string>();
+                    foreach (var prop in errors.EnumerateObject())
+                    {
+                        if (prop.Value.ValueKind == JsonValueKind.Array)
+                        {
+                            foreach (var item in prop.Value.EnumerateArray())
+                            {
+                                var msg = item.GetString();
+                                if (!string.IsNullOrWhiteSpace(msg))
+                                    messages.Add("- " + msg);
+                            }
+                        }
+                    }
+                    if (messages.Count > 0)
+                        return string.Join(Environment.NewLine, messages);
+                }
+                if (doc.RootElement.TryGetProperty("message", out var messageProp))
+                {
+                    return messageProp.GetString() ?? body;
+                }
+            }
+            catch
+            {
+                // Giữ nguyên phản hồi thô nếu không phải JSON chuẩn
+            }
+
+            return body;
         }
 
         // Hàm phụ trợ: Xóa trắng các ô nhập liệu sau khi thao tác xong

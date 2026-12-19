@@ -13,11 +13,14 @@ namespace MiniSupermarket.WinForms
         // Lưu trữ JWT Token nhận từ Server sau khi đăng nhập thành công
         public static string JwtToken { get; set; } = string.Empty;
 
-        // Lưu trữ vai trò người dùng (Admin / Cashier) để phân quyền giao diện
+        // Lưu trữ vai trò người dùng (Admin / Cashier / Warehouse) để phân quyền giao diện
         public static string CurrentRole { get; set; } = string.Empty;
 
         // Lưu trữ tên tài khoản đang đăng nhập
         public static string CurrentUsername { get; set; } = string.Empty;
+
+        // Lưu trữ họ tên đầy đủ của nhân viên
+        public static string CurrentFullName { get; set; } = string.Empty;
 
         // Xóa thông tin phiên làm việc khi đăng xuất
         public static void Clear()
@@ -25,6 +28,7 @@ namespace MiniSupermarket.WinForms
             JwtToken = string.Empty;
             CurrentRole = string.Empty;
             CurrentUsername = string.Empty;
+            CurrentFullName = string.Empty;
         }
     }
 
@@ -48,6 +52,24 @@ namespace MiniSupermarket.WinForms
 
         private static readonly HttpClient _client = CreateHttpClient();
 
+        // Thuộc tính Client dùng chung tự động đính kèm JWT Bearer Token của phiên hiện tại
+        public static HttpClient Client
+        {
+            get
+            {
+                if (!string.IsNullOrEmpty(SessionManager.JwtToken))
+                {
+                    _client.DefaultRequestHeaders.Authorization =
+                        new AuthenticationHeaderValue("Bearer", SessionManager.JwtToken);
+                }
+                else
+                {
+                    _client.DefaultRequestHeaders.Authorization = null;
+                }
+                return _client;
+            }
+        }
+
         // Hàm gọi API đăng nhập lấy Token
         public static async Task<bool> LoginAsync(string username, string password)
         {
@@ -59,7 +81,12 @@ namespace MiniSupermarket.WinForms
                 using var doc = JsonDocument.Parse(jsonString);
                 SessionManager.JwtToken = doc.RootElement.GetProperty("token").GetString() ?? string.Empty;
                 SessionManager.CurrentRole = doc.RootElement.GetProperty("role").GetString() ?? string.Empty;
-                SessionManager.CurrentUsername = username;
+                SessionManager.CurrentUsername = doc.RootElement.TryGetProperty("username", out var uProp)
+                    ? (uProp.GetString() ?? username)
+                    : username;
+                SessionManager.CurrentFullName = doc.RootElement.TryGetProperty("fullName", out var fnProp)
+                    ? (fnProp.GetString() ?? string.Empty)
+                    : string.Empty;
                 return true;
             }
             return false;
@@ -68,8 +95,7 @@ namespace MiniSupermarket.WinForms
         // Hàm gọi API lấy dữ liệu có gắn kèm Bearer Token bảo mật
         public static async Task<string> GetDataWithTokenAsync(string endpoint)
         {
-            _client.DefaultRequestHeaders.Authorization = new AuthenticationHeaderValue("Bearer", SessionManager.JwtToken);
-            var response = await _client.GetAsync(endpoint);
+            var response = await Client.GetAsync(endpoint);
             if (response.IsSuccessStatusCode)
             {
                 return await response.Content.ReadAsStringAsync();

@@ -1,0 +1,6 @@
+SELECT TOP (1000) [Id]
+      ,[Username]
+      ,[FullName]
+      ,[Role]
+      ,[IsActive]
+  FROM [TaThanhHaiMiniSupermarketDb].[dbo].[Users]

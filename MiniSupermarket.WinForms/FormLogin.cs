@@ -8,7 +8,7 @@ namespace MiniSupermarket.WinForms
 {
     public partial class FormLogin : Form
     {
-        // Khởi tạo HttpClient trỏ đến địa chỉ của Web API Backend (Kiểm tra lại Port)
+        // Khởi tạo HttpClient trỏ đến địa chỉ của Web API Backend
         private static readonly HttpClient _client = new HttpClient(new HttpClientHandler
         {
             ServerCertificateCustomValidationCallback = (sender, cert, chain, sslPolicyErrors) => true
@@ -28,7 +28,6 @@ namespace MiniSupermarket.WinForms
             string username = txtUser.Text.Trim();
             string password = txtPass.Text.Trim();
 
-            // Kiểm tra ràng buộc cơ bản phía Client
             if (string.IsNullOrEmpty(username) || string.IsNullOrEmpty(password))
             {
                 MessageBox.Show("Vui lòng nhập đầy đủ tài khoản và mật khẩu!", "Cảnh báo", MessageBoxButtons.OK, MessageBoxIcon.Warning);
@@ -39,27 +38,27 @@ namespace MiniSupermarket.WinForms
             {
                 btnLogin.Enabled = false;
 
-                // Đóng gói dữ liệu gửi lên endpoint POST /api/auth/login
                 var loginData = new { Username = username, Password = password };
                 var response = await _client.PostAsJsonAsync("auth/login", loginData);
+                var jsonString = await response.Content.ReadAsStringAsync();
 
                 if (response.IsSuccessStatusCode)
                 {
-                    // Đọc chuỗi JSON trả về từ Server khi đăng nhập thành công
-                    var jsonString = await response.Content.ReadAsStringAsync();
                     using var doc = JsonDocument.Parse(jsonString);
 
-                    // Trích xuất Token và Role lưu vào lớp tĩnh SessionManager dùng chung toàn ứng dụng
                     SessionManager.JwtToken = doc.RootElement.GetProperty("token").GetString() ?? string.Empty;
                     SessionManager.CurrentRole = doc.RootElement.GetProperty("role").GetString() ?? string.Empty;
-                    SessionManager.CurrentUsername = username;
+                    SessionManager.CurrentUsername = doc.RootElement.TryGetProperty("username", out var uProp)
+                        ? (uProp.GetString() ?? username)
+                        : username;
+                    SessionManager.CurrentFullName = doc.RootElement.TryGetProperty("fullName", out var fnProp)
+                        ? (fnProp.GetString() ?? string.Empty)
+                        : string.Empty;
 
-                    MessageBox.Show($"Đăng nhập thành công với quyền: {SessionManager.CurrentRole}", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Information);
-
-                    // Mở Form điều khiển chính (MainForm) và ẩn Form đăng nhập đi
-                    using var mainForm = new MainForm();
+                    // Mở khung điều khiển trung tâm Single-Form Shell (FormMainShell - Buổi 4)
+                    using var mainShell = new FormMainShell();
                     this.Hide();
-                    var result = mainForm.ShowDialog();
+                    var result = mainShell.ShowDialog();
 
                     if (result == DialogResult.Retry)
                     {
@@ -71,12 +70,23 @@ namespace MiniSupermarket.WinForms
                     }
                     else
                     {
-                        this.Close(); // Đóng hẳn ứng dụng khi form chính tắt
+                        this.Close();
                     }
                 }
                 else
                 {
-                    MessageBox.Show("Sai tài khoản hoặc mật khẩu!", "Đăng nhập thất bại", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    string errorMsg = "Sai tài khoản hoặc mật khẩu!";
+                    try
+                    {
+                        using var errDoc = JsonDocument.Parse(jsonString);
+                        if (errDoc.RootElement.TryGetProperty("message", out var msgProp))
+                        {
+                            errorMsg = msgProp.GetString() ?? errorMsg;
+                        }
+                    }
+                    catch { }
+
+                    MessageBox.Show(errorMsg, "Đăng nhập thất bại", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 }
             }
             catch (Exception ex)

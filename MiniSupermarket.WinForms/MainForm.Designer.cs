@@ -98,9 +98,9 @@ namespace MiniSupermarket.WinForms
             this.btnLogout.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnLogout.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Bold);
             this.btnLogout.ForeColor = System.Drawing.Color.White;
-            this.btnLogout.Location = new System.Drawing.Point(210, 298);
+            this.btnLogout.Location = new System.Drawing.Point(175, 298);
             this.btnLogout.Name = "btnLogout";
-            this.btnLogout.Size = new System.Drawing.Size(200, 38);
+            this.btnLogout.Size = new System.Drawing.Size(270, 38);
             this.btnLogout.TabIndex = 3;
             this.btnLogout.Text = "🚪 Đăng xuất / Đổi tài khoản";
             this.btnLogout.UseVisualStyleBackColor = false;

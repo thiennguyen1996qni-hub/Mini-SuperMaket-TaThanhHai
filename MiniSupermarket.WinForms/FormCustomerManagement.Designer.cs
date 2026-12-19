@@ -58,6 +58,7 @@ namespace MiniSupermarket.WinForms
             this.grpSearch.Controls.Add(this.txtKeyword);
             this.grpSearch.Controls.Add(this.btnSearch);
             this.grpSearch.Font = new System.Drawing.Font("Segoe UI", 9.5F);
+            this.grpSearch.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) | System.Windows.Forms.AnchorStyles.Right)));
             this.grpSearch.Location = new System.Drawing.Point(20, 55);
             this.grpSearch.Name = "grpSearch";
             this.grpSearch.Size = new System.Drawing.Size(820, 65);
@@ -74,12 +75,14 @@ namespace MiniSupermarket.WinForms
             this.lblKeyword.Text = "Tên hoặc Số ĐT:";
 
             // txtKeyword
+            this.txtKeyword.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) | System.Windows.Forms.AnchorStyles.Right)));
             this.txtKeyword.Location = new System.Drawing.Point(145, 25);
             this.txtKeyword.Name = "txtKeyword";
             this.txtKeyword.Size = new System.Drawing.Size(530, 24);
             this.txtKeyword.TabIndex = 1;
 
             // btnSearch
+            this.btnSearch.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.btnSearch.BackColor = System.Drawing.Color.ForestGreen;
             this.btnSearch.ForeColor = System.Drawing.Color.White;
             this.btnSearch.Location = new System.Drawing.Point(690, 22);
@@ -108,6 +111,7 @@ namespace MiniSupermarket.WinForms
             this.grpInfo.Controls.Add(this.btnUpdate);
             this.grpInfo.Controls.Add(this.btnDelete);
             this.grpInfo.Font = new System.Drawing.Font("Segoe UI", 9.5F);
+            this.grpInfo.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) | System.Windows.Forms.AnchorStyles.Right)));
             this.grpInfo.Location = new System.Drawing.Point(20, 130);
             this.grpInfo.Name = "grpInfo";
             this.grpInfo.Size = new System.Drawing.Size(820, 180);
@@ -253,6 +257,7 @@ namespace MiniSupermarket.WinForms
             this.btnDelete.Click += new System.EventHandler(this.btnDelete_Click);
 
             // dgvCustomers
+            this.dgvCustomers.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) | System.Windows.Forms.AnchorStyles.Left) | System.Windows.Forms.AnchorStyles.Right)));
             this.dgvCustomers.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.dgvCustomers.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dgvCustomers.Location = new System.Drawing.Point(20, 325);
