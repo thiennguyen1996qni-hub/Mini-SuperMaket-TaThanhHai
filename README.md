@@ -1,5 +1,6 @@
-# 🛒 HỆ THỐNG QUẢN LÝ SIÊU THỊ MINI (MINISUPERMARKET SYSTEM)
+# 🌱 HỆ THỐNG QUẢN LÝ CỬA HÀNG BÁN LẺ - SIÊU THỊ MINI RAU SẠCH ĐÀ LẠT FARM
 
+> **Tên đề tài:** Nghiên cứu và Xây dựng Ứng dụng Quản lý Cửa hàng Bán lẻ sử dụng .NET Core Web API — Siêu thị Mini Rau sạch Đà Lạt Farm  
 > **Môn học:** Lập trình Ứng dụng .NET Core (Mã môn: 229162)  
 > **Lộ trình Thực hành Đồ án:**  
 > - **Buổi 1:** Xây dựng RESTful Web API & Kết nối WinForms Client (CRUD)  
@@ -61,8 +62,8 @@ Hệ thống được hoàn thiện theo mô hình **3 tầng chuẩn doanh nghi
 
 Cơ sở dữ liệu **`TaThanhHaiMiniSupermarketDb`** được quản lý hoàn toàn bằng **EF Core Code-First Migrations**:
 1. **`Users`:** Lưu trữ 15 tài khoản nhân viên, vai trò (`Admin` / `Cashier` / `Warehouse`) và trạng thái khóa (`IsActive`).
-2. **`Categories`:** 15 nhóm hàng hóa siêu thị mồi ban đầu.
-3. **`Products`:** 15 sản phẩm mẫu có mã vạch `8938501000001` → `8938501000015` liên kết khóa ngoại với `Categories`.
+2. **`Categories`:** 15 nhóm hàng rau sạch & nông sản Đà Lạt Farm (*Rau ăn lá hữu cơ*, *Củ quả tươi*, *Nấm tươi*, *Dâu tây & Trái cây*, *Hoa Atiso & Trà*...).
+3. **`Products`:** 15 sản phẩm rau sạch & đặc sản Đà Lạt Farm có mã vạch `8938501000001` → `8938501000015` liên kết khóa ngoại với `Categories`.
 4. **`Customers`:** 15 khách hàng thân thiết mẫu, hạng thẻ (`Chuẩn`, `Bạc`, `Vàng`, `Bạch Kim`) và tự động cộng điểm tích lũy khi thanh toán POS.
 5. **`Orders` & `OrderDetails`:** Lưu hóa đơn bán hàng tại quầy POS (15 hóa đơn & 15 chi tiết hóa đơn mẫu), tự động trừ tồn kho `StockQuantity` và tổng hợp dữ liệu thời gian thực cho `FormQuickReport`.
 

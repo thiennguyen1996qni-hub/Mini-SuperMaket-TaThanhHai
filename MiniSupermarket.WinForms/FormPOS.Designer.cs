@@ -283,7 +283,7 @@ namespace MiniSupermarket.WinForms
             this.lblBarcodeHint.Name = "lblBarcodeHint";
             this.lblBarcodeHint.Size = new System.Drawing.Size(445, 15);
             this.lblBarcodeHint.TabIndex = 3;
-            this.lblBarcodeHint.Text = "Mã vạch mẫu: 8938501000001 (Oreo), 8938501000002 (Coca), 8938501000003 (Sữa)";
+            this.lblBarcodeHint.Text = "Mã vạch mẫu: 8938501000001 (Xà lách), 8938501000005 (Dâu tây), 8938501000012 (Sữa Đà Lạt)";
 
             // dgvCart
             this.dgvCart.AllowUserToAddRows = false;

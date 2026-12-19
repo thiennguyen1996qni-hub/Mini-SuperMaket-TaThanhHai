@@ -47,92 +47,92 @@ namespace MiniSupermarket.API.Migrations
                         new
                         {
                             CategoryId = 1,
-                            CategoryName = "Bánh kẹo & Đồ ăn vặt",
-                            Description = "Snack, bánh quy, kẹo dẻo các loại"
+                            CategoryName = "Rau ăn lá hữu cơ Đà Lạt",
+                            Description = "Xà lách thủy canh, cải bó xôi, cải ngọt chuẩn VietGAP"
                         },
                         new
                         {
                             CategoryId = 2,
-                            CategoryName = "Nước giải khát & Trà",
-                            Description = "Nước ngọt có gas, nước khoáng, trà đóng chai"
+                            CategoryName = "Củ quả tươi Đà Lạt",
+                            Description = "Cà rốt, khoai tây hồng, củ dền đỏ, su hào tươi"
                         },
                         new
                         {
                             CategoryId = 3,
-                            CategoryName = "Sữa & Sản phẩm từ sữa",
-                            Description = "Sữa tươi, sữa chua, phô mai dinh dưỡng"
+                            CategoryName = "Rau gia vị & Thảo mộc",
+                            Description = "Hương thảo, mùi tây, ngò rí, hành lá, húng quế"
                         },
                         new
                         {
                             CategoryId = 4,
-                            CategoryName = "Mì gói & Thực phẩm ăn liền",
-                            Description = "Mì ăn liền, phở khô, cháo gói tiện lợi"
+                            CategoryName = "Nấm tươi các loại",
+                            Description = "Nấm đùi gà, nấm kim châm, nấm bào ngư trắng Đà Lạt"
                         },
                         new
                         {
                             CategoryId = 5,
-                            CategoryName = "Gia vị & Dầu ăn",
-                            Description = "Nước mắm, hạt nêm, dầu thực vật, nước tương"
+                            CategoryName = "Trái cây đặc sản Đà Lạt",
+                            Description = "Dâu tây giống Nhật, bơ sáp 034, hồng giòn cao nguyên"
                         },
                         new
                         {
                             CategoryId = 6,
-                            CategoryName = "Lương thực & Gạo ngũ cốc",
-                            Description = "Gạo thơm ST25, yến mạch, đậu các loại"
+                            CategoryName = "Cà chua & Dưa leo thủy canh",
+                            Description = "Cà chua bi đỏ, cà chua beef, dưa leo baby giòn ngọt"
                         },
                         new
                         {
                             CategoryId = 7,
-                            CategoryName = "Thực phẩm đông lạnh",
-                            Description = "Xúc xích, cá viên, há cảo, kem lạnh"
+                            CategoryName = "Ớt chuông & Rau màu cao cấp",
+                            Description = "Ớt chuông 3 màu, bông cải xanh, bông cải trắng"
                         },
                         new
                         {
                             CategoryId = 8,
-                            CategoryName = "Đồ hộp & Thực phẩm chế biến",
-                            Description = "Cá hộp, thịt hộp, pate, dưa muối"
+                            CategoryName = "Khoai lang & Nông sản củ",
+                            Description = "Khoai lang mật Tà Nung, khoai môn sáp Lâm Đồng"
                         },
                         new
                         {
                             CategoryId = 9,
-                            CategoryName = "Cà phê & Đồ uống pha chế",
-                            Description = "Cà phê hòa tan, ca cao, trà túi lọc"
+                            CategoryName = "Hoa Atiso & Trà thảo dược",
+                            Description = "Bông atiso tươi loại 1, trà atiso túi lọc, trà hoa cúc"
                         },
                         new
                         {
                             CategoryId = 10,
-                            CategoryName = "Chăm sóc cá nhân",
-                            Description = "Dầu gội, sữa tắm, kem đánh răng"
+                            CategoryName = "Mứt & Trái cây sấy Đà Lạt",
+                            Description = "Hồng treo gió, dâu tây sấy dẻo, khoai lang sấy giòn"
                         },
                         new
                         {
                             CategoryId = 11,
-                            CategoryName = "Hóa mỹ phẩm & Giặt tẩy",
-                            Description = "Nước giặt, nước rửa chén, nước lau sàn"
+                            CategoryName = "Nước ép & Sinh tố nguyên chất",
+                            Description = "Nước cốt dâu tằm, nước ép chanh dây, siro atiso"
                         },
                         new
                         {
                             CategoryId = 12,
-                            CategoryName = "Đồ dùng gia đình & Nhà bếp",
-                            Description = "Khăn giấy, màng bọc thực phẩm, túi rác"
+                            CategoryName = "Sữa tươi & Sữa hạt nông trại",
+                            Description = "Sữa tươi thanh trùng Đà Lạt Milk, sữa đậu nành, sữa bắp"
                         },
                         new
                         {
                             CategoryId = 13,
-                            CategoryName = "Chăm sóc mẹ & Bé",
-                            Description = "Sữa bột trẻ em, tã bỉm, khăn ướt"
+                            CategoryName = "Mật ong & Đặc sản cao nguyên",
+                            Description = "Mật ong hoa cà phê, phấn hoa rừng, tinh bột nghệ"
                         },
                         new
                         {
                             CategoryId = 14,
-                            CategoryName = "Trái cây & Rau củ tươi",
-                            Description = "Trái cây theo mùa, rau sạch VietGAP"
+                            CategoryName = "Đậu hạt & Ngũ cốc dinh dưỡng",
+                            Description = "Hạt macca Lâm Đồng, đậu ngự Đà Lạt, hạt điều rang"
                         },
                         new
                         {
                             CategoryId = 15,
-                            CategoryName = "Văn phòng phẩm tiện ích",
-                            Description = "Pin tiểu, bút viết, sổ tay, băng keo"
+                            CategoryName = "Gia vị tự nhiên & Sốt salad",
+                            Description = "Sốt mè rang hữu cơ, dầu ô liu, giấm táo tự nhiên"
                         });
                 });
 
@@ -347,7 +347,7 @@ namespace MiniSupermarket.API.Migrations
                             CashierUsername = "cashier01",
                             CustomerId = 1,
                             OrderDate = new DateTime(2026, 12, 19, 8, 15, 0, 0, DateTimeKind.Unspecified),
-                            TotalAmount = 37000m
+                            TotalAmount = 56000m
                         },
                         new
                         {
@@ -355,7 +355,7 @@ namespace MiniSupermarket.API.Migrations
                             CashierUsername = "cashier02",
                             CustomerId = 2,
                             OrderDate = new DateTime(2026, 12, 19, 8, 40, 0, 0, DateTimeKind.Unspecified),
-                            TotalAmount = 50000m
+                            TotalAmount = 96000m
                         },
                         new
                         {
@@ -363,7 +363,7 @@ namespace MiniSupermarket.API.Migrations
                             CashierUsername = "cashier03",
                             CustomerId = 3,
                             OrderDate = new DateTime(2026, 12, 19, 9, 5, 0, 0, DateTimeKind.Unspecified),
-                            TotalAmount = 102000m
+                            TotalAmount = 44000m
                         },
                         new
                         {
@@ -371,7 +371,7 @@ namespace MiniSupermarket.API.Migrations
                             CashierUsername = "cashier01",
                             CustomerId = 4,
                             OrderDate = new DateTime(2026, 12, 19, 9, 30, 0, 0, DateTimeKind.Unspecified),
-                            TotalAmount = 118000m
+                            TotalAmount = 90000m
                         },
                         new
                         {
@@ -379,7 +379,7 @@ namespace MiniSupermarket.API.Migrations
                             CashierUsername = "cashier04",
                             CustomerId = 5,
                             OrderDate = new DateTime(2026, 12, 19, 10, 0, 0, 0, DateTimeKind.Unspecified),
-                            TotalAmount = 84000m
+                            TotalAmount = 165000m
                         },
                         new
                         {
@@ -387,7 +387,7 @@ namespace MiniSupermarket.API.Migrations
                             CashierUsername = "cashier02",
                             CustomerId = 6,
                             OrderDate = new DateTime(2026, 12, 19, 10, 25, 0, 0, DateTimeKind.Unspecified),
-                            TotalAmount = 185000m
+                            TotalAmount = 76000m
                         },
                         new
                         {
@@ -395,7 +395,7 @@ namespace MiniSupermarket.API.Migrations
                             CashierUsername = "cashier05",
                             CustomerId = 7,
                             OrderDate = new DateTime(2026, 12, 19, 10, 50, 0, 0, DateTimeKind.Unspecified),
-                            TotalAmount = 108000m
+                            TotalAmount = 96000m
                         },
                         new
                         {
@@ -403,7 +403,7 @@ namespace MiniSupermarket.API.Migrations
                             CashierUsername = "cashier03",
                             CustomerId = 8,
                             OrderDate = new DateTime(2026, 12, 19, 11, 15, 0, 0, DateTimeKind.Unspecified),
-                            TotalAmount = 96000m
+                            TotalAmount = 65000m
                         },
                         new
                         {
@@ -411,7 +411,7 @@ namespace MiniSupermarket.API.Migrations
                             CashierUsername = "cashier06",
                             CustomerId = 9,
                             OrderDate = new DateTime(2026, 12, 19, 11, 45, 0, 0, DateTimeKind.Unspecified),
-                            TotalAmount = 136000m
+                            TotalAmount = 120000m
                         },
                         new
                         {
@@ -419,7 +419,7 @@ namespace MiniSupermarket.API.Migrations
                             CashierUsername = "cashier01",
                             CustomerId = 10,
                             OrderDate = new DateTime(2026, 12, 19, 12, 30, 0, 0, DateTimeKind.Unspecified),
-                            TotalAmount = 169000m
+                            TotalAmount = 195000m
                         },
                         new
                         {
@@ -427,7 +427,7 @@ namespace MiniSupermarket.API.Migrations
                             CashierUsername = "cashier04",
                             CustomerId = 11,
                             OrderDate = new DateTime(2026, 12, 19, 13, 10, 0, 0, DateTimeKind.Unspecified),
-                            TotalAmount = 215000m
+                            TotalAmount = 170000m
                         },
                         new
                         {
@@ -435,7 +435,7 @@ namespace MiniSupermarket.API.Migrations
                             CashierUsername = "cashier02",
                             CustomerId = 12,
                             OrderDate = new DateTime(2026, 12, 19, 13, 45, 0, 0, DateTimeKind.Unspecified),
-                            TotalAmount = 158000m
+                            TotalAmount = 126000m
                         },
                         new
                         {
@@ -443,7 +443,7 @@ namespace MiniSupermarket.API.Migrations
                             CashierUsername = "cashier05",
                             CustomerId = 13,
                             OrderDate = new DateTime(2026, 12, 19, 14, 20, 0, 0, DateTimeKind.Unspecified),
-                            TotalAmount = 265000m
+                            TotalAmount = 145000m
                         },
                         new
                         {
@@ -451,7 +451,7 @@ namespace MiniSupermarket.API.Migrations
                             CashierUsername = "cashier06",
                             CustomerId = 14,
                             OrderDate = new DateTime(2026, 12, 19, 14, 55, 0, 0, DateTimeKind.Unspecified),
-                            TotalAmount = 270000m
+                            TotalAmount = 175000m
                         },
                         new
                         {
@@ -459,7 +459,7 @@ namespace MiniSupermarket.API.Migrations
                             CashierUsername = "cashier03",
                             CustomerId = 15,
                             OrderDate = new DateTime(2026, 12, 19, 15, 30, 0, 0, DateTimeKind.Unspecified),
-                            TotalAmount = 174000m
+                            TotalAmount = 110000m
                         });
                 });
 
@@ -498,47 +498,47 @@ namespace MiniSupermarket.API.Migrations
                             OrderId = 1,
                             ProductId = 1,
                             Quantity = 2,
-                            UnitPrice = 18500m
+                            UnitPrice = 28000m
                         },
                         new
                         {
                             OrderDetailId = 2,
                             OrderId = 2,
                             ProductId = 2,
-                            Quantity = 5,
-                            UnitPrice = 10000m
+                            Quantity = 3,
+                            UnitPrice = 32000m
                         },
                         new
                         {
                             OrderDetailId = 3,
                             OrderId = 3,
                             ProductId = 3,
-                            Quantity = 3,
-                            UnitPrice = 34000m
+                            Quantity = 2,
+                            UnitPrice = 22000m
                         },
                         new
                         {
                             OrderDetailId = 4,
                             OrderId = 4,
                             ProductId = 4,
-                            Quantity = 1,
-                            UnitPrice = 118000m
+                            Quantity = 2,
+                            UnitPrice = 45000m
                         },
                         new
                         {
                             OrderDetailId = 5,
                             OrderId = 5,
                             ProductId = 5,
-                            Quantity = 2,
-                            UnitPrice = 42000m
+                            Quantity = 1,
+                            UnitPrice = 165000m
                         },
                         new
                         {
                             OrderDetailId = 6,
                             OrderId = 6,
                             ProductId = 6,
-                            Quantity = 1,
-                            UnitPrice = 185000m
+                            Quantity = 2,
+                            UnitPrice = 38000m
                         },
                         new
                         {
@@ -546,23 +546,23 @@ namespace MiniSupermarket.API.Migrations
                             OrderId = 7,
                             ProductId = 7,
                             Quantity = 2,
-                            UnitPrice = 54000m
+                            UnitPrice = 48000m
                         },
                         new
                         {
                             OrderDetailId = 8,
                             OrderId = 8,
                             ProductId = 8,
-                            Quantity = 3,
-                            UnitPrice = 32000m
+                            Quantity = 1,
+                            UnitPrice = 65000m
                         },
                         new
                         {
                             OrderDetailId = 9,
                             OrderId = 9,
                             ProductId = 9,
-                            Quantity = 2,
-                            UnitPrice = 68000m
+                            Quantity = 1,
+                            UnitPrice = 120000m
                         },
                         new
                         {
@@ -570,23 +570,23 @@ namespace MiniSupermarket.API.Migrations
                             OrderId = 10,
                             ProductId = 10,
                             Quantity = 1,
-                            UnitPrice = 169000m
+                            UnitPrice = 195000m
                         },
                         new
                         {
                             OrderDetailId = 11,
                             OrderId = 11,
                             ProductId = 11,
-                            Quantity = 1,
-                            UnitPrice = 215000m
+                            Quantity = 2,
+                            UnitPrice = 85000m
                         },
                         new
                         {
                             OrderDetailId = 12,
                             OrderId = 12,
                             ProductId = 12,
-                            Quantity = 2,
-                            UnitPrice = 79000m
+                            Quantity = 3,
+                            UnitPrice = 42000m
                         },
                         new
                         {
@@ -594,23 +594,23 @@ namespace MiniSupermarket.API.Migrations
                             OrderId = 13,
                             ProductId = 13,
                             Quantity = 1,
-                            UnitPrice = 265000m
+                            UnitPrice = 145000m
                         },
                         new
                         {
                             OrderDetailId = 14,
                             OrderId = 14,
                             ProductId = 14,
-                            Quantity = 2,
-                            UnitPrice = 135000m
+                            Quantity = 1,
+                            UnitPrice = 175000m
                         },
                         new
                         {
                             OrderDetailId = 15,
                             OrderId = 15,
                             ProductId = 15,
-                            Quantity = 3,
-                            UnitPrice = 58000m
+                            Quantity = 2,
+                            UnitPrice = 55000m
                         });
                 });
 
@@ -656,8 +656,8 @@ namespace MiniSupermarket.API.Migrations
                             ProductId = 1,
                             Barcode = "8938501000001",
                             CategoryId = 1,
-                            Price = 18500m,
-                            ProductName = "Bánh quy Oreo Socola 133g",
+                            Price = 28000m,
+                            ProductName = "Xà lách thủy canh Lolo xanh Đà Lạt (300g)",
                             StockQuantity = 120
                         },
                         new
@@ -665,17 +665,17 @@ namespace MiniSupermarket.API.Migrations
                             ProductId = 2,
                             Barcode = "8938501000002",
                             CategoryId = 2,
-                            Price = 10000m,
-                            ProductName = "Nước ngọt Coca-Cola Lon 330ml",
-                            StockQuantity = 240
+                            Price = 32000m,
+                            ProductName = "Cà rốt tươi Đà Lạt chuẩn VietGAP (Túi 1kg)",
+                            StockQuantity = 150
                         },
                         new
                         {
                             ProductId = 3,
                             Barcode = "8938501000003",
                             CategoryId = 3,
-                            Price = 34000m,
-                            ProductName = "Sữa tươi tiệt trùng Vinamilk 100% 1L",
+                            Price = 22000m,
+                            ProductName = "Rau mùi tây & Hương thảo tươi (Vỉ 100g)",
                             StockQuantity = 90
                         },
                         new
@@ -683,107 +683,107 @@ namespace MiniSupermarket.API.Migrations
                             ProductId = 4,
                             Barcode = "8938501000004",
                             CategoryId = 4,
-                            Price = 118000m,
-                            ProductName = "Thùng 30 gói Mì Hảo Hảo Tôm Chua Cay",
-                            StockQuantity = 65
+                            Price = 45000m,
+                            ProductName = "Nấm đùi gà tươi Đà Lạt Farm (Khay 300g)",
+                            StockQuantity = 85
                         },
                         new
                         {
                             ProductId = 5,
                             Barcode = "8938501000005",
                             CategoryId = 5,
-                            Price = 42000m,
-                            ProductName = "Nước mắm Nam Ngư Đệ Nhị Chai 750ml",
-                            StockQuantity = 75
+                            Price = 165000m,
+                            ProductName = "Dâu tây giống Nhật Đà Lạt (Hộp 500g)",
+                            StockQuantity = 45
                         },
                         new
                         {
                             ProductId = 6,
                             Barcode = "8938501000006",
                             CategoryId = 6,
-                            Price = 185000m,
-                            ProductName = "Gạo thơm đặc sản ST25 Ông Cua Túi 5kg",
-                            StockQuantity = 40
+                            Price = 38000m,
+                            ProductName = "Cà chua bi thủy canh đỏ (Hộp 500g)",
+                            StockQuantity = 110
                         },
                         new
                         {
                             ProductId = 7,
                             Barcode = "8938501000007",
                             CategoryId = 7,
-                            Price = 54000m,
-                            ProductName = "Xúc xích tiệt trùng Vissan Dinh dưỡng 500g",
-                            StockQuantity = 55
+                            Price = 48000m,
+                            ProductName = "Ớt chuông Đà Lạt 3 màu (Combo 500g)",
+                            StockQuantity = 75
                         },
                         new
                         {
                             ProductId = 8,
                             Barcode = "8938501000008",
                             CategoryId = 8,
-                            Price = 32000m,
-                            ProductName = "Cá ngừ ngâm dầu Hạ Long Hộp 175g",
-                            StockQuantity = 80
+                            Price = 65000m,
+                            ProductName = "Khoai lang mật Tà Nung Đà Lạt (Túi 2kg)",
+                            StockQuantity = 95
                         },
                         new
                         {
                             ProductId = 9,
                             Barcode = "8938501000009",
                             CategoryId = 9,
-                            Price = 68000m,
-                            ProductName = "Cà phê hòa tan Trung Nguyên G7 (Hộp 21 gói)",
-                            StockQuantity = 95
+                            Price = 120000m,
+                            ProductName = "Bông Atiso tươi Đà Lạt loại 1 (Túi 1kg)",
+                            StockQuantity = 50
                         },
                         new
                         {
                             ProductId = 10,
                             Barcode = "8938501000010",
                             CategoryId = 10,
-                            Price = 169000m,
-                            ProductName = "Dầu gội Clear Mát Lạnh Bạc Hà Chai 630g",
-                            StockQuantity = 45
+                            Price = 195000m,
+                            ProductName = "Hồng treo gió công nghệ Nhật (Hộp 500g)",
+                            StockQuantity = 40
                         },
                         new
                         {
                             ProductId = 11,
                             Barcode = "8938501000011",
                             CategoryId = 11,
-                            Price = 215000m,
-                            ProductName = "Nước giặt OMO Matic Cửa Trước Túi 3.6kg",
-                            StockQuantity = 38
+                            Price = 85000m,
+                            ProductName = "Nước cốt dâu tằm Đà Lạt nguyên chất (500ml)",
+                            StockQuantity = 60
                         },
                         new
                         {
                             ProductId = 12,
                             Barcode = "8938501000012",
                             CategoryId = 12,
-                            Price = 79000m,
-                            ProductName = "Lốc 10 cuộn Khăn giấy lụa Puri Cao cấp",
-                            StockQuantity = 60
+                            Price = 42000m,
+                            ProductName = "Sữa tươi thanh trùng Đà Lạt Milk (950ml)",
+                            StockQuantity = 80
                         },
                         new
                         {
                             ProductId = 13,
                             Barcode = "8938501000013",
                             CategoryId = 13,
-                            Price = 265000m,
-                            ProductName = "Tã quần Bobby Siêu Thấm Size L (Gói 54 miếng)",
-                            StockQuantity = 30
+                            Price = 145000m,
+                            ProductName = "Mật ong hoa cà phê Lâm Đồng (Chai 500ml)",
+                            StockQuantity = 55
                         },
                         new
                         {
                             ProductId = 14,
                             Barcode = "8938501000014",
                             CategoryId = 14,
-                            Price = 135000m,
-                            ProductName = "Táo Envy New Zealand Nhập khẩu (Hộp 1kg)",
-                            StockQuantity = 25
+                            Price = 175000m,
+                            ProductName = "Hạt Macca nứt vỏ Lâm Đồng (Hộp 500g)",
+                            StockQuantity = 35
                         },
                         new
                         {
                             ProductId = 15,
                             Barcode = "8938501000015",
                             CategoryId = 15,
-                            Price = 58000m,
-                            ProductName = "Vỉ 4 viên Pin Kiềm Energizer Max AA",
+                            Price = 55000m,
+                            ProductName = "Sốt mè rang trộn salad hữu cơ (Chai 250ml)",
                             StockQuantity = 100
                         });
                 });

@@ -56,7 +56,7 @@ namespace MiniSupermarket.WinForms
             this.lblLogo.Name = "lblLogo";
             this.lblLogo.Size = new System.Drawing.Size(172, 25);
             this.lblLogo.TabIndex = 0;
-            this.lblLogo.Text = "🛒 MiniMart POS";
+            this.lblLogo.Text = "🌱 Đà Lạt Farm";
 
             // lblLogoSub
             this.lblLogoSub.AutoSize = true;
@@ -66,7 +66,7 @@ namespace MiniSupermarket.WinForms
             this.lblLogoSub.Name = "lblLogoSub";
             this.lblLogoSub.Size = new System.Drawing.Size(185, 15);
             this.lblLogoSub.TabIndex = 1;
-            this.lblLogoSub.Text = "Retail & Inventory Enterprise";
+            this.lblLogoSub.Text = "Siêu thị Mini Rau sạch";
 
             // Cấu hình chung cho 6 nút điều hướng Sidebar (Dock = Top giúp tự động dồn khít khi ẩn theo Role)
             ConfigureNavButton(this.btnPOS, "btnPOS", "🛒   Bán hàng (POS)", 1, this.btnPOS_Click);
@@ -176,7 +176,7 @@ namespace MiniSupermarket.WinForms
             this.Controls.Add(this.panelSidebar);
             this.Name = "FormMainShell";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Text = "Hệ thống Quản lý Bán lẻ & Tồn kho Siêu thị Mini";
+            this.Text = "Siêu thị Mini Rau sạch Đà Lạt Farm - Hệ thống Quản lý Bán lẻ";
             this.Load += new System.EventHandler(this.FormMainShell_Load);
             this.panelSidebar.ResumeLayout(false);
             this.panelLogo.ResumeLayout(false);

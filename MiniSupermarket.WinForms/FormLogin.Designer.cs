@@ -51,11 +51,11 @@ namespace MiniSupermarket.WinForms
             this.lblSubTitle.AutoSize = true;
             this.lblSubTitle.Font = new System.Drawing.Font("Segoe UI", 9.5F);
             this.lblSubTitle.ForeColor = System.Drawing.Color.LightSkyBlue;
-            this.lblSubTitle.Location = new System.Drawing.Point(75, 52);
+            this.lblSubTitle.Location = new System.Drawing.Point(55, 52);
             this.lblSubTitle.Name = "lblSubTitle";
-            this.lblSubTitle.Size = new System.Drawing.Size(290, 17);
+            this.lblSubTitle.Size = new System.Drawing.Size(330, 17);
             this.lblSubTitle.TabIndex = 1;
-            this.lblSubTitle.Text = "Siêu thị Mini - Xác thực bảo mật JWT Token";
+            this.lblSubTitle.Text = "Siêu thị Mini Rau sạch Đà Lạt Farm (JWT)";
 
             // lblUser
             this.lblUser.AutoSize = true;
@@ -131,7 +131,7 @@ namespace MiniSupermarket.WinForms
             this.MaximizeBox = false;
             this.Name = "FormLogin";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Text = "MiniSupermarket - Đăng nhập";
+            this.Text = "Đà Lạt Farm - Đăng nhập hệ thống";
             this.panelHeader.ResumeLayout(false);
             this.panelHeader.PerformLayout();
             this.ResumeLayout(false);

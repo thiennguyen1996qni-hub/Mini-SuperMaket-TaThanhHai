@@ -35,23 +35,23 @@ namespace MiniSupermarket.API.Data
                 entity.Property(c => c.MembershipRank).HasDefaultValue("Chuẩn");
             });
 
-            // 1. Nạp sẵn 15 danh mục nhóm hàng siêu thị vào bảng Categories
+            // 1. Nạp sẵn 15 danh mục nhóm hàng Siêu thị Mini Rau sạch Đà Lạt Farm vào bảng Categories
             modelBuilder.Entity<Category>().HasData(
-                new Category { CategoryId = 1, CategoryName = "Bánh kẹo & Đồ ăn vặt", Description = "Snack, bánh quy, kẹo dẻo các loại" },
-                new Category { CategoryId = 2, CategoryName = "Nước giải khát & Trà", Description = "Nước ngọt có gas, nước khoáng, trà đóng chai" },
-                new Category { CategoryId = 3, CategoryName = "Sữa & Sản phẩm từ sữa", Description = "Sữa tươi, sữa chua, phô mai dinh dưỡng" },
-                new Category { CategoryId = 4, CategoryName = "Mì gói & Thực phẩm ăn liền", Description = "Mì ăn liền, phở khô, cháo gói tiện lợi" },
-                new Category { CategoryId = 5, CategoryName = "Gia vị & Dầu ăn", Description = "Nước mắm, hạt nêm, dầu thực vật, nước tương" },
-                new Category { CategoryId = 6, CategoryName = "Lương thực & Gạo ngũ cốc", Description = "Gạo thơm ST25, yến mạch, đậu các loại" },
-                new Category { CategoryId = 7, CategoryName = "Thực phẩm đông lạnh", Description = "Xúc xích, cá viên, há cảo, kem lạnh" },
-                new Category { CategoryId = 8, CategoryName = "Đồ hộp & Thực phẩm chế biến", Description = "Cá hộp, thịt hộp, pate, dưa muối" },
-                new Category { CategoryId = 9, CategoryName = "Cà phê & Đồ uống pha chế", Description = "Cà phê hòa tan, ca cao, trà túi lọc" },
-                new Category { CategoryId = 10, CategoryName = "Chăm sóc cá nhân", Description = "Dầu gội, sữa tắm, kem đánh răng" },
-                new Category { CategoryId = 11, CategoryName = "Hóa mỹ phẩm & Giặt tẩy", Description = "Nước giặt, nước rửa chén, nước lau sàn" },
-                new Category { CategoryId = 12, CategoryName = "Đồ dùng gia đình & Nhà bếp", Description = "Khăn giấy, màng bọc thực phẩm, túi rác" },
-                new Category { CategoryId = 13, CategoryName = "Chăm sóc mẹ & Bé", Description = "Sữa bột trẻ em, tã bỉm, khăn ướt" },
-                new Category { CategoryId = 14, CategoryName = "Trái cây & Rau củ tươi", Description = "Trái cây theo mùa, rau sạch VietGAP" },
-                new Category { CategoryId = 15, CategoryName = "Văn phòng phẩm tiện ích", Description = "Pin tiểu, bút viết, sổ tay, băng keo" }
+                new Category { CategoryId = 1, CategoryName = "Rau ăn lá hữu cơ Đà Lạt", Description = "Xà lách thủy canh, cải bó xôi, cải ngọt chuẩn VietGAP" },
+                new Category { CategoryId = 2, CategoryName = "Củ quả tươi Đà Lạt", Description = "Cà rốt, khoai tây hồng, củ dền đỏ, su hào tươi" },
+                new Category { CategoryId = 3, CategoryName = "Rau gia vị & Thảo mộc", Description = "Hương thảo, mùi tây, ngò rí, hành lá, húng quế" },
+                new Category { CategoryId = 4, CategoryName = "Nấm tươi các loại", Description = "Nấm đùi gà, nấm kim châm, nấm bào ngư trắng Đà Lạt" },
+                new Category { CategoryId = 5, CategoryName = "Trái cây đặc sản Đà Lạt", Description = "Dâu tây giống Nhật, bơ sáp 034, hồng giòn cao nguyên" },
+                new Category { CategoryId = 6, CategoryName = "Cà chua & Dưa leo thủy canh", Description = "Cà chua bi đỏ, cà chua beef, dưa leo baby giòn ngọt" },
+                new Category { CategoryId = 7, CategoryName = "Ớt chuông & Rau màu cao cấp", Description = "Ớt chuông 3 màu, bông cải xanh, bông cải trắng" },
+                new Category { CategoryId = 8, CategoryName = "Khoai lang & Nông sản củ", Description = "Khoai lang mật Tà Nung, khoai môn sáp Lâm Đồng" },
+                new Category { CategoryId = 9, CategoryName = "Hoa Atiso & Trà thảo dược", Description = "Bông atiso tươi loại 1, trà atiso túi lọc, trà hoa cúc" },
+                new Category { CategoryId = 10, CategoryName = "Mứt & Trái cây sấy Đà Lạt", Description = "Hồng treo gió, dâu tây sấy dẻo, khoai lang sấy giòn" },
+                new Category { CategoryId = 11, CategoryName = "Nước ép & Sinh tố nguyên chất", Description = "Nước cốt dâu tằm, nước ép chanh dây, siro atiso" },
+                new Category { CategoryId = 12, CategoryName = "Sữa tươi & Sữa hạt nông trại", Description = "Sữa tươi thanh trùng Đà Lạt Milk, sữa đậu nành, sữa bắp" },
+                new Category { CategoryId = 13, CategoryName = "Mật ong & Đặc sản cao nguyên", Description = "Mật ong hoa cà phê, phấn hoa rừng, tinh bột nghệ" },
+                new Category { CategoryId = 14, CategoryName = "Đậu hạt & Ngũ cốc dinh dưỡng", Description = "Hạt macca Lâm Đồng, đậu ngự Đà Lạt, hạt điều rang" },
+                new Category { CategoryId = 15, CategoryName = "Gia vị tự nhiên & Sốt salad", Description = "Sốt mè rang hữu cơ, dầu ô liu, giấm táo tự nhiên" }
             );
 
             // 2. Nạp sẵn 15 khách hàng thân thiết vào bảng Customers (Số nhà, Đường, Phường, TP. HCM)
@@ -92,60 +92,60 @@ namespace MiniSupermarket.API.Data
                 new User { Id = 15, Username = "supervisor", Password = "123456", FullName = "Mai Giám Sát", Role = "Admin", IsActive = true }
             );
 
-            // 4. Nạp sẵn 15 sản phẩm mẫu chuẩn mã vạch EAN-13 phân bổ trên 15 nhóm hàng (giống chuẩn 15 dòng)
+            // 4. Nạp sẵn 15 sản phẩm rau sạch & nông sản Đà Lạt Farm chuẩn mã vạch EAN-13
             modelBuilder.Entity<Product>().HasData(
-                new Product { ProductId = 1, Barcode = "8938501000001", ProductName = "Bánh quy Oreo Socola 133g", Price = 18500m, StockQuantity = 120, CategoryId = 1 },
-                new Product { ProductId = 2, Barcode = "8938501000002", ProductName = "Nước ngọt Coca-Cola Lon 330ml", Price = 10000m, StockQuantity = 240, CategoryId = 2 },
-                new Product { ProductId = 3, Barcode = "8938501000003", ProductName = "Sữa tươi tiệt trùng Vinamilk 100% 1L", Price = 34000m, StockQuantity = 90, CategoryId = 3 },
-                new Product { ProductId = 4, Barcode = "8938501000004", ProductName = "Thùng 30 gói Mì Hảo Hảo Tôm Chua Cay", Price = 118000m, StockQuantity = 65, CategoryId = 4 },
-                new Product { ProductId = 5, Barcode = "8938501000005", ProductName = "Nước mắm Nam Ngư Đệ Nhị Chai 750ml", Price = 42000m, StockQuantity = 75, CategoryId = 5 },
-                new Product { ProductId = 6, Barcode = "8938501000006", ProductName = "Gạo thơm đặc sản ST25 Ông Cua Túi 5kg", Price = 185000m, StockQuantity = 40, CategoryId = 6 },
-                new Product { ProductId = 7, Barcode = "8938501000007", ProductName = "Xúc xích tiệt trùng Vissan Dinh dưỡng 500g", Price = 54000m, StockQuantity = 55, CategoryId = 7 },
-                new Product { ProductId = 8, Barcode = "8938501000008", ProductName = "Cá ngừ ngâm dầu Hạ Long Hộp 175g", Price = 32000m, StockQuantity = 80, CategoryId = 8 },
-                new Product { ProductId = 9, Barcode = "8938501000009", ProductName = "Cà phê hòa tan Trung Nguyên G7 (Hộp 21 gói)", Price = 68000m, StockQuantity = 95, CategoryId = 9 },
-                new Product { ProductId = 10, Barcode = "8938501000010", ProductName = "Dầu gội Clear Mát Lạnh Bạc Hà Chai 630g", Price = 169000m, StockQuantity = 45, CategoryId = 10 },
-                new Product { ProductId = 11, Barcode = "8938501000011", ProductName = "Nước giặt OMO Matic Cửa Trước Túi 3.6kg", Price = 215000m, StockQuantity = 38, CategoryId = 11 },
-                new Product { ProductId = 12, Barcode = "8938501000012", ProductName = "Lốc 10 cuộn Khăn giấy lụa Puri Cao cấp", Price = 79000m, StockQuantity = 60, CategoryId = 12 },
-                new Product { ProductId = 13, Barcode = "8938501000013", ProductName = "Tã quần Bobby Siêu Thấm Size L (Gói 54 miếng)", Price = 265000m, StockQuantity = 30, CategoryId = 13 },
-                new Product { ProductId = 14, Barcode = "8938501000014", ProductName = "Táo Envy New Zealand Nhập khẩu (Hộp 1kg)", Price = 135000m, StockQuantity = 25, CategoryId = 14 },
-                new Product { ProductId = 15, Barcode = "8938501000015", ProductName = "Vỉ 4 viên Pin Kiềm Energizer Max AA", Price = 58000m, StockQuantity = 100, CategoryId = 15 }
+                new Product { ProductId = 1, Barcode = "8938501000001", ProductName = "Xà lách thủy canh Lolo xanh Đà Lạt (300g)", Price = 28000m, StockQuantity = 120, CategoryId = 1 },
+                new Product { ProductId = 2, Barcode = "8938501000002", ProductName = "Cà rốt tươi Đà Lạt chuẩn VietGAP (Túi 1kg)", Price = 32000m, StockQuantity = 150, CategoryId = 2 },
+                new Product { ProductId = 3, Barcode = "8938501000003", ProductName = "Rau mùi tây & Hương thảo tươi (Vỉ 100g)", Price = 22000m, StockQuantity = 90, CategoryId = 3 },
+                new Product { ProductId = 4, Barcode = "8938501000004", ProductName = "Nấm đùi gà tươi Đà Lạt Farm (Khay 300g)", Price = 45000m, StockQuantity = 85, CategoryId = 4 },
+                new Product { ProductId = 5, Barcode = "8938501000005", ProductName = "Dâu tây giống Nhật Đà Lạt (Hộp 500g)", Price = 165000m, StockQuantity = 45, CategoryId = 5 },
+                new Product { ProductId = 6, Barcode = "8938501000006", ProductName = "Cà chua bi thủy canh đỏ (Hộp 500g)", Price = 38000m, StockQuantity = 110, CategoryId = 6 },
+                new Product { ProductId = 7, Barcode = "8938501000007", ProductName = "Ớt chuông Đà Lạt 3 màu (Combo 500g)", Price = 48000m, StockQuantity = 75, CategoryId = 7 },
+                new Product { ProductId = 8, Barcode = "8938501000008", ProductName = "Khoai lang mật Tà Nung Đà Lạt (Túi 2kg)", Price = 65000m, StockQuantity = 95, CategoryId = 8 },
+                new Product { ProductId = 9, Barcode = "8938501000009", ProductName = "Bông Atiso tươi Đà Lạt loại 1 (Túi 1kg)", Price = 120000m, StockQuantity = 50, CategoryId = 9 },
+                new Product { ProductId = 10, Barcode = "8938501000010", ProductName = "Hồng treo gió công nghệ Nhật (Hộp 500g)", Price = 195000m, StockQuantity = 40, CategoryId = 10 },
+                new Product { ProductId = 11, Barcode = "8938501000011", ProductName = "Nước cốt dâu tằm Đà Lạt nguyên chất (500ml)", Price = 85000m, StockQuantity = 60, CategoryId = 11 },
+                new Product { ProductId = 12, Barcode = "8938501000012", ProductName = "Sữa tươi thanh trùng Đà Lạt Milk (950ml)", Price = 42000m, StockQuantity = 80, CategoryId = 12 },
+                new Product { ProductId = 13, Barcode = "8938501000013", ProductName = "Mật ong hoa cà phê Lâm Đồng (Chai 500ml)", Price = 145000m, StockQuantity = 55, CategoryId = 13 },
+                new Product { ProductId = 14, Barcode = "8938501000014", ProductName = "Hạt Macca nứt vỏ Lâm Đồng (Hộp 500g)", Price = 175000m, StockQuantity = 35, CategoryId = 14 },
+                new Product { ProductId = 15, Barcode = "8938501000015", ProductName = "Sốt mè rang trộn salad hữu cơ (Chai 250ml)", Price = 55000m, StockQuantity = 100, CategoryId = 15 }
             );
 
             // 5. Nạp sẵn 15 hóa đơn mẫu vào Orders & 15 dòng chi tiết vào OrderDetails (đồng bộ 15 dòng toàn bộ 6 bảng)
             modelBuilder.Entity<Order>().HasData(
-                new Order { OrderId = 1, OrderDate = new DateTime(2026, 12, 19, 8, 15, 0), CashierUsername = "cashier01", CustomerId = 1, TotalAmount = 37000m },
-                new Order { OrderId = 2, OrderDate = new DateTime(2026, 12, 19, 8, 40, 0), CashierUsername = "cashier02", CustomerId = 2, TotalAmount = 50000m },
-                new Order { OrderId = 3, OrderDate = new DateTime(2026, 12, 19, 9, 5, 0), CashierUsername = "cashier03", CustomerId = 3, TotalAmount = 102000m },
-                new Order { OrderId = 4, OrderDate = new DateTime(2026, 12, 19, 9, 30, 0), CashierUsername = "cashier01", CustomerId = 4, TotalAmount = 118000m },
-                new Order { OrderId = 5, OrderDate = new DateTime(2026, 12, 19, 10, 0, 0), CashierUsername = "cashier04", CustomerId = 5, TotalAmount = 84000m },
-                new Order { OrderId = 6, OrderDate = new DateTime(2026, 12, 19, 10, 25, 0), CashierUsername = "cashier02", CustomerId = 6, TotalAmount = 185000m },
-                new Order { OrderId = 7, OrderDate = new DateTime(2026, 12, 19, 10, 50, 0), CashierUsername = "cashier05", CustomerId = 7, TotalAmount = 108000m },
-                new Order { OrderId = 8, OrderDate = new DateTime(2026, 12, 19, 11, 15, 0), CashierUsername = "cashier03", CustomerId = 8, TotalAmount = 96000m },
-                new Order { OrderId = 9, OrderDate = new DateTime(2026, 12, 19, 11, 45, 0), CashierUsername = "cashier06", CustomerId = 9, TotalAmount = 136000m },
-                new Order { OrderId = 10, OrderDate = new DateTime(2026, 12, 19, 12, 30, 0), CashierUsername = "cashier01", CustomerId = 10, TotalAmount = 169000m },
-                new Order { OrderId = 11, OrderDate = new DateTime(2026, 12, 19, 13, 10, 0), CashierUsername = "cashier04", CustomerId = 11, TotalAmount = 215000m },
-                new Order { OrderId = 12, OrderDate = new DateTime(2026, 12, 19, 13, 45, 0), CashierUsername = "cashier02", CustomerId = 12, TotalAmount = 158000m },
-                new Order { OrderId = 13, OrderDate = new DateTime(2026, 12, 19, 14, 20, 0), CashierUsername = "cashier05", CustomerId = 13, TotalAmount = 265000m },
-                new Order { OrderId = 14, OrderDate = new DateTime(2026, 12, 19, 14, 55, 0), CashierUsername = "cashier06", CustomerId = 14, TotalAmount = 270000m },
-                new Order { OrderId = 15, OrderDate = new DateTime(2026, 12, 19, 15, 30, 0), CashierUsername = "cashier03", CustomerId = 15, TotalAmount = 174000m }
+                new Order { OrderId = 1, OrderDate = new DateTime(2026, 12, 19, 8, 15, 0), CashierUsername = "cashier01", CustomerId = 1, TotalAmount = 56000m },
+                new Order { OrderId = 2, OrderDate = new DateTime(2026, 12, 19, 8, 40, 0), CashierUsername = "cashier02", CustomerId = 2, TotalAmount = 96000m },
+                new Order { OrderId = 3, OrderDate = new DateTime(2026, 12, 19, 9, 5, 0), CashierUsername = "cashier03", CustomerId = 3, TotalAmount = 44000m },
+                new Order { OrderId = 4, OrderDate = new DateTime(2026, 12, 19, 9, 30, 0), CashierUsername = "cashier01", CustomerId = 4, TotalAmount = 90000m },
+                new Order { OrderId = 5, OrderDate = new DateTime(2026, 12, 19, 10, 0, 0), CashierUsername = "cashier04", CustomerId = 5, TotalAmount = 165000m },
+                new Order { OrderId = 6, OrderDate = new DateTime(2026, 12, 19, 10, 25, 0), CashierUsername = "cashier02", CustomerId = 6, TotalAmount = 76000m },
+                new Order { OrderId = 7, OrderDate = new DateTime(2026, 12, 19, 10, 50, 0), CashierUsername = "cashier05", CustomerId = 7, TotalAmount = 96000m },
+                new Order { OrderId = 8, OrderDate = new DateTime(2026, 12, 19, 11, 15, 0), CashierUsername = "cashier03", CustomerId = 8, TotalAmount = 65000m },
+                new Order { OrderId = 9, OrderDate = new DateTime(2026, 12, 19, 11, 45, 0), CashierUsername = "cashier06", CustomerId = 9, TotalAmount = 120000m },
+                new Order { OrderId = 10, OrderDate = new DateTime(2026, 12, 19, 12, 30, 0), CashierUsername = "cashier01", CustomerId = 10, TotalAmount = 195000m },
+                new Order { OrderId = 11, OrderDate = new DateTime(2026, 12, 19, 13, 10, 0), CashierUsername = "cashier04", CustomerId = 11, TotalAmount = 170000m },
+                new Order { OrderId = 12, OrderDate = new DateTime(2026, 12, 19, 13, 45, 0), CashierUsername = "cashier02", CustomerId = 12, TotalAmount = 126000m },
+                new Order { OrderId = 13, OrderDate = new DateTime(2026, 12, 19, 14, 20, 0), CashierUsername = "cashier05", CustomerId = 13, TotalAmount = 145000m },
+                new Order { OrderId = 14, OrderDate = new DateTime(2026, 12, 19, 14, 55, 0), CashierUsername = "cashier06", CustomerId = 14, TotalAmount = 175000m },
+                new Order { OrderId = 15, OrderDate = new DateTime(2026, 12, 19, 15, 30, 0), CashierUsername = "cashier03", CustomerId = 15, TotalAmount = 110000m }
             );
 
             modelBuilder.Entity<OrderDetail>().HasData(
-                new OrderDetail { OrderDetailId = 1, OrderId = 1, ProductId = 1, Quantity = 2, UnitPrice = 18500m },
-                new OrderDetail { OrderDetailId = 2, OrderId = 2, ProductId = 2, Quantity = 5, UnitPrice = 10000m },
-                new OrderDetail { OrderDetailId = 3, OrderId = 3, ProductId = 3, Quantity = 3, UnitPrice = 34000m },
-                new OrderDetail { OrderDetailId = 4, OrderId = 4, ProductId = 4, Quantity = 1, UnitPrice = 118000m },
-                new OrderDetail { OrderDetailId = 5, OrderId = 5, ProductId = 5, Quantity = 2, UnitPrice = 42000m },
-                new OrderDetail { OrderDetailId = 6, OrderId = 6, ProductId = 6, Quantity = 1, UnitPrice = 185000m },
-                new OrderDetail { OrderDetailId = 7, OrderId = 7, ProductId = 7, Quantity = 2, UnitPrice = 54000m },
-                new OrderDetail { OrderDetailId = 8, OrderId = 8, ProductId = 8, Quantity = 3, UnitPrice = 32000m },
-                new OrderDetail { OrderDetailId = 9, OrderId = 9, ProductId = 9, Quantity = 2, UnitPrice = 68000m },
-                new OrderDetail { OrderDetailId = 10, OrderId = 10, ProductId = 10, Quantity = 1, UnitPrice = 169000m },
-                new OrderDetail { OrderDetailId = 11, OrderId = 11, ProductId = 11, Quantity = 1, UnitPrice = 215000m },
-                new OrderDetail { OrderDetailId = 12, OrderId = 12, ProductId = 12, Quantity = 2, UnitPrice = 79000m },
-                new OrderDetail { OrderDetailId = 13, OrderId = 13, ProductId = 13, Quantity = 1, UnitPrice = 265000m },
-                new OrderDetail { OrderDetailId = 14, OrderId = 14, ProductId = 14, Quantity = 2, UnitPrice = 135000m },
-                new OrderDetail { OrderDetailId = 15, OrderId = 15, ProductId = 15, Quantity = 3, UnitPrice = 58000m }
+                new OrderDetail { OrderDetailId = 1, OrderId = 1, ProductId = 1, Quantity = 2, UnitPrice = 28000m },
+                new OrderDetail { OrderDetailId = 2, OrderId = 2, ProductId = 2, Quantity = 3, UnitPrice = 32000m },
+                new OrderDetail { OrderDetailId = 3, OrderId = 3, ProductId = 3, Quantity = 2, UnitPrice = 22000m },
+                new OrderDetail { OrderDetailId = 4, OrderId = 4, ProductId = 4, Quantity = 2, UnitPrice = 45000m },
+                new OrderDetail { OrderDetailId = 5, OrderId = 5, ProductId = 5, Quantity = 1, UnitPrice = 165000m },
+                new OrderDetail { OrderDetailId = 6, OrderId = 6, ProductId = 6, Quantity = 2, UnitPrice = 38000m },
+                new OrderDetail { OrderDetailId = 7, OrderId = 7, ProductId = 7, Quantity = 2, UnitPrice = 48000m },
+                new OrderDetail { OrderDetailId = 8, OrderId = 8, ProductId = 8, Quantity = 1, UnitPrice = 65000m },
+                new OrderDetail { OrderDetailId = 9, OrderId = 9, ProductId = 9, Quantity = 1, UnitPrice = 120000m },
+                new OrderDetail { OrderDetailId = 10, OrderId = 10, ProductId = 10, Quantity = 1, UnitPrice = 195000m },
+                new OrderDetail { OrderDetailId = 11, OrderId = 11, ProductId = 11, Quantity = 2, UnitPrice = 85000m },
+                new OrderDetail { OrderDetailId = 12, OrderId = 12, ProductId = 12, Quantity = 3, UnitPrice = 42000m },
+                new OrderDetail { OrderDetailId = 13, OrderId = 13, ProductId = 13, Quantity = 1, UnitPrice = 145000m },
+                new OrderDetail { OrderDetailId = 14, OrderId = 14, ProductId = 14, Quantity = 1, UnitPrice = 175000m },
+                new OrderDetail { OrderDetailId = 15, OrderId = 15, ProductId = 15, Quantity = 2, UnitPrice = 55000m }
             );
         }
     }
