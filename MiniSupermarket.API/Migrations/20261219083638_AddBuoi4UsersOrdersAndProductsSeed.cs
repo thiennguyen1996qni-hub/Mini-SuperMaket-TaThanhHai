@@ -8,82 +8,11 @@ using Microsoft.EntityFrameworkCore.Migrations;
 namespace MiniSupermarket.API.Migrations
 {
     /// <inheritdoc />
-    public partial class InitialCreateDatabase : Migration
+    public partial class AddBuoi4UsersOrdersAndProductsSeed : Migration
     {
         /// <inheritdoc />
         protected override void Up(MigrationBuilder migrationBuilder)
         {
-            migrationBuilder.CreateTable(
-                name: "Categories",
-                columns: table => new
-                {
-                    CategoryId = table.Column<int>(type: "int", nullable: false)
-                        .Annotation("SqlServer:Identity", "1, 1"),
-                    CategoryName = table.Column<string>(type: "nvarchar(100)", maxLength: 100, nullable: false),
-                    Description = table.Column<string>(type: "nvarchar(255)", maxLength: 255, nullable: true)
-                },
-                constraints: table =>
-                {
-                    table.PrimaryKey("PK_Categories", x => x.CategoryId);
-                });
-
-            migrationBuilder.CreateTable(
-                name: "Customers",
-                columns: table => new
-                {
-                    CustomerId = table.Column<int>(type: "int", nullable: false)
-                        .Annotation("SqlServer:Identity", "1, 1"),
-                    CustomerName = table.Column<string>(type: "nvarchar(100)", maxLength: 100, nullable: false),
-                    PhoneNumber = table.Column<string>(type: "varchar(15)", maxLength: 15, nullable: false),
-                    Address = table.Column<string>(type: "nvarchar(200)", maxLength: 200, nullable: true),
-                    RewardPoints = table.Column<int>(type: "int", nullable: false, defaultValue: 0),
-                    MembershipRank = table.Column<string>(type: "nvarchar(50)", maxLength: 50, nullable: false, defaultValue: "Chuẩn")
-                },
-                constraints: table =>
-                {
-                    table.PrimaryKey("PK_Customers", x => x.CustomerId);
-                });
-
-            migrationBuilder.CreateTable(
-                name: "Users",
-                columns: table => new
-                {
-                    Id = table.Column<int>(type: "int", nullable: false)
-                        .Annotation("SqlServer:Identity", "1, 1"),
-                    Username = table.Column<string>(type: "nvarchar(50)", maxLength: 50, nullable: false),
-                    Password = table.Column<string>(type: "nvarchar(100)", maxLength: 100, nullable: false),
-                    FullName = table.Column<string>(type: "nvarchar(100)", maxLength: 100, nullable: false),
-                    Role = table.Column<string>(type: "nvarchar(30)", maxLength: 30, nullable: false),
-                    IsActive = table.Column<bool>(type: "bit", nullable: false)
-                },
-                constraints: table =>
-                {
-                    table.PrimaryKey("PK_Users", x => x.Id);
-                });
-
-            migrationBuilder.CreateTable(
-                name: "Products",
-                columns: table => new
-                {
-                    ProductId = table.Column<int>(type: "int", nullable: false)
-                        .Annotation("SqlServer:Identity", "1, 1"),
-                    Barcode = table.Column<string>(type: "nvarchar(50)", maxLength: 50, nullable: false),
-                    ProductName = table.Column<string>(type: "nvarchar(150)", maxLength: 150, nullable: false),
-                    Price = table.Column<decimal>(type: "decimal(18,2)", nullable: false),
-                    StockQuantity = table.Column<int>(type: "int", nullable: false),
-                    CategoryId = table.Column<int>(type: "int", nullable: false)
-                },
-                constraints: table =>
-                {
-                    table.PrimaryKey("PK_Products", x => x.ProductId);
-                    table.ForeignKey(
-                        name: "FK_Products_Categories_CategoryId",
-                        column: x => x.CategoryId,
-                        principalTable: "Categories",
-                        principalColumn: "CategoryId",
-                        onDelete: ReferentialAction.Cascade);
-                });
-
             migrationBuilder.CreateTable(
                 name: "Orders",
                 columns: table => new
@@ -103,6 +32,23 @@ namespace MiniSupermarket.API.Migrations
                         column: x => x.CustomerId,
                         principalTable: "Customers",
                         principalColumn: "CustomerId");
+                });
+
+            migrationBuilder.CreateTable(
+                name: "Users",
+                columns: table => new
+                {
+                    Id = table.Column<int>(type: "int", nullable: false)
+                        .Annotation("SqlServer:Identity", "1, 1"),
+                    Username = table.Column<string>(type: "nvarchar(50)", maxLength: 50, nullable: false),
+                    Password = table.Column<string>(type: "nvarchar(100)", maxLength: 100, nullable: false),
+                    FullName = table.Column<string>(type: "nvarchar(100)", maxLength: 100, nullable: false),
+                    Role = table.Column<string>(type: "nvarchar(30)", maxLength: 30, nullable: false),
+                    IsActive = table.Column<bool>(type: "bit", nullable: false)
+                },
+                constraints: table =>
+                {
+                    table.PrimaryKey("PK_Users", x => x.Id);
                 });
 
             migrationBuilder.CreateTable(
@@ -138,11 +84,6 @@ namespace MiniSupermarket.API.Migrations
                 columns: new[] { "CategoryId", "CategoryName", "Description" },
                 values: new object[,]
                 {
-                    { 1, "Bánh kẹo & Đồ ăn vặt", "Snack, bánh quy, kẹo dẻo các loại" },
-                    { 2, "Nước giải khát & Trà", "Nước ngọt có gas, nước khoáng, trà đóng chai" },
-                    { 3, "Sữa & Sản phẩm từ sữa", "Sữa tươi, sữa chua, phô mai dinh dưỡng" },
-                    { 4, "Mì gói & Thực phẩm ăn liền", "Mì ăn liền, phở khô, cháo gói tiện lợi" },
-                    { 5, "Gia vị & Dầu ăn", "Nước mắm, hạt nêm, dầu thực vật, nước tương" },
                     { 6, "Lương thực & Gạo ngũ cốc", "Gạo thơm ST25, yến mạch, đậu các loại" },
                     { 7, "Thực phẩm đông lạnh", "Xúc xích, cá viên, há cảo, kem lạnh" },
                     { 8, "Đồ hộp & Thực phẩm chế biến", "Cá hộp, thịt hộp, pate, dưa muối" },
@@ -160,9 +101,6 @@ namespace MiniSupermarket.API.Migrations
                 columns: new[] { "CustomerId", "Address", "CustomerName", "MembershipRank", "PhoneNumber", "RewardPoints" },
                 values: new object[,]
                 {
-                    { 1, "Quận 1, TP. HCM", "Nguyễn Văn A", "Vàng", "0901122334", 150 },
-                    { 2, "Quận 3, TP. HCM", "Trần Thị B", "Bạc", "0918877665", 50 },
-                    { 3, "Quận Gò Vấp, TP. HCM", "Lê Văn C", "Chuẩn", "0983344556", 10 },
                     { 4, "Quận Bình Thạnh, TP. HCM", "Phạm Hồng Nhung", "Bạch Kim", "0988456789", 520 },
                     { 5, "Quận Phú Nhuận, TP. HCM", "Võ Thành Nam", "Bạc", "0909567890", 80 },
                     { 6, "TP. Thủ Đức, TP. HCM", "Đặng Minh Tuấn", "Vàng", "0932111222", 210 },
@@ -175,6 +113,23 @@ namespace MiniSupermarket.API.Migrations
                     { 13, "Quận Bình Tân, TP. HCM", "Hồ Ngọc Lan", "Chuẩn", "0989888999", 30 },
                     { 14, "Quận 4, TP. HCM", "Đỗ Quang Vinh", "Vàng", "0907999000", 185 },
                     { 15, "Quận 2, TP. Thủ Đức", "Mai Phương Thúy", "Bạc", "0919000111", 110 }
+                });
+
+            migrationBuilder.InsertData(
+                table: "Orders",
+                columns: new[] { "OrderId", "CashierUsername", "CustomerId", "OrderDate", "TotalAmount" },
+                values: new object[] { 1, "cashier01", 1, new DateTime(2026, 12, 19, 9, 15, 0, 0, DateTimeKind.Unspecified), 222000m });
+
+            migrationBuilder.InsertData(
+                table: "Products",
+                columns: new[] { "ProductId", "Barcode", "CategoryId", "Price", "ProductName", "StockQuantity" },
+                values: new object[,]
+                {
+                    { 1, "8938501000001", 1, 18500m, "Bánh quy Oreo Socola 133g", 120 },
+                    { 2, "8938501000002", 2, 10000m, "Nước ngọt Coca-Cola Lon 330ml", 240 },
+                    { 3, "8938501000003", 3, 34000m, "Sữa tươi tiệt trùng Vinamilk 100% 1L", 90 },
+                    { 4, "8938501000004", 4, 118000m, "Thùng 30 gói Mì Hảo Hảo Tôm Chua Cay", 65 },
+                    { 5, "8938501000005", 5, 42000m, "Nước mắm Nam Ngư Đệ Nhị Chai 750ml", 75 }
                 });
 
             migrationBuilder.InsertData(
@@ -200,11 +155,15 @@ namespace MiniSupermarket.API.Migrations
                 });
 
             migrationBuilder.InsertData(
+                table: "OrderDetails",
+                columns: new[] { "OrderDetailId", "OrderId", "ProductId", "Quantity", "UnitPrice" },
+                values: new object[] { 1, 1, 1, 2, 18500m });
+
+            migrationBuilder.InsertData(
                 table: "Orders",
                 columns: new[] { "OrderId", "CashierUsername", "CustomerId", "OrderDate", "TotalAmount" },
                 values: new object[,]
                 {
-                    { 1, "cashier01", 1, new DateTime(2026, 12, 19, 9, 15, 0, 0, DateTimeKind.Unspecified), 222000m },
                     { 2, "cashier02", 4, new DateTime(2026, 12, 19, 10, 30, 0, 0, DateTimeKind.Unspecified), 384000m },
                     { 3, "cashier01", 6, new DateTime(2026, 12, 19, 13, 45, 0, 0, DateTimeKind.Unspecified), 136000m }
                 });
@@ -214,11 +173,6 @@ namespace MiniSupermarket.API.Migrations
                 columns: new[] { "ProductId", "Barcode", "CategoryId", "Price", "ProductName", "StockQuantity" },
                 values: new object[,]
                 {
-                    { 1, "8938501000001", 1, 18500m, "Bánh quy Oreo Socola 133g", 120 },
-                    { 2, "8938501000002", 2, 10000m, "Nước ngọt Coca-Cola Lon 330ml", 240 },
-                    { 3, "8938501000003", 3, 34000m, "Sữa tươi tiệt trùng Vinamilk 100% 1L", 90 },
-                    { 4, "8938501000004", 4, 118000m, "Thùng 30 gói Mì Hảo Hảo Tôm Chua Cay", 65 },
-                    { 5, "8938501000005", 5, 42000m, "Nước mắm Nam Ngư Đệ Nhị Chai 750ml", 75 },
                     { 6, "8938501000006", 6, 185000m, "Gạo thơm đặc sản ST25 Ông Cua Túi 5kg", 40 },
                     { 7, "8938501000007", 7, 54000m, "Xúc xích tiệt trùng Vissan Dinh dưỡng 500g", 55 },
                     { 8, "8938501000008", 8, 32000m, "Cá ngừ ngâm dầu Hạ Long Hộp 175g", 80 },
@@ -236,7 +190,6 @@ namespace MiniSupermarket.API.Migrations
                 columns: new[] { "OrderDetailId", "OrderId", "ProductId", "Quantity", "UnitPrice" },
                 values: new object[,]
                 {
-                    { 1, 1, 1, 2, 18500m },
                     { 2, 1, 6, 1, 185000m },
                     { 3, 2, 10, 1, 169000m },
                     { 4, 2, 11, 1, 215000m },
@@ -259,17 +212,6 @@ namespace MiniSupermarket.API.Migrations
                 column: "CustomerId");
 
             migrationBuilder.CreateIndex(
-                name: "IX_Products_Barcode",
-                table: "Products",
-                column: "Barcode",
-                unique: true);
-
-            migrationBuilder.CreateIndex(
-                name: "IX_Products_CategoryId",
-                table: "Products",
-                column: "CategoryId");
-
-            migrationBuilder.CreateIndex(
                 name: "IX_Users_Username",
                 table: "Users",
                 column: "Username",
@@ -288,14 +230,190 @@ namespace MiniSupermarket.API.Migrations
             migrationBuilder.DropTable(
                 name: "Orders");
 
-            migrationBuilder.DropTable(
-                name: "Products");
+            migrationBuilder.DeleteData(
+                table: "Customers",
+                keyColumn: "CustomerId",
+                keyValue: 4);
 
-            migrationBuilder.DropTable(
-                name: "Customers");
+            migrationBuilder.DeleteData(
+                table: "Customers",
+                keyColumn: "CustomerId",
+                keyValue: 5);
 
-            migrationBuilder.DropTable(
-                name: "Categories");
+            migrationBuilder.DeleteData(
+                table: "Customers",
+                keyColumn: "CustomerId",
+                keyValue: 6);
+
+            migrationBuilder.DeleteData(
+                table: "Customers",
+                keyColumn: "CustomerId",
+                keyValue: 7);
+
+            migrationBuilder.DeleteData(
+                table: "Customers",
+                keyColumn: "CustomerId",
+                keyValue: 8);
+
+            migrationBuilder.DeleteData(
+                table: "Customers",
+                keyColumn: "CustomerId",
+                keyValue: 9);
+
+            migrationBuilder.DeleteData(
+                table: "Customers",
+                keyColumn: "CustomerId",
+                keyValue: 10);
+
+            migrationBuilder.DeleteData(
+                table: "Customers",
+                keyColumn: "CustomerId",
+                keyValue: 11);
+
+            migrationBuilder.DeleteData(
+                table: "Customers",
+                keyColumn: "CustomerId",
+                keyValue: 12);
+
+            migrationBuilder.DeleteData(
+                table: "Customers",
+                keyColumn: "CustomerId",
+                keyValue: 13);
+
+            migrationBuilder.DeleteData(
+                table: "Customers",
+                keyColumn: "CustomerId",
+                keyValue: 14);
+
+            migrationBuilder.DeleteData(
+                table: "Customers",
+                keyColumn: "CustomerId",
+                keyValue: 15);
+
+            migrationBuilder.DeleteData(
+                table: "Products",
+                keyColumn: "ProductId",
+                keyValue: 1);
+
+            migrationBuilder.DeleteData(
+                table: "Products",
+                keyColumn: "ProductId",
+                keyValue: 2);
+
+            migrationBuilder.DeleteData(
+                table: "Products",
+                keyColumn: "ProductId",
+                keyValue: 3);
+
+            migrationBuilder.DeleteData(
+                table: "Products",
+                keyColumn: "ProductId",
+                keyValue: 4);
+
+            migrationBuilder.DeleteData(
+                table: "Products",
+                keyColumn: "ProductId",
+                keyValue: 5);
+
+            migrationBuilder.DeleteData(
+                table: "Products",
+                keyColumn: "ProductId",
+                keyValue: 6);
+
+            migrationBuilder.DeleteData(
+                table: "Products",
+                keyColumn: "ProductId",
+                keyValue: 7);
+
+            migrationBuilder.DeleteData(
+                table: "Products",
+                keyColumn: "ProductId",
+                keyValue: 8);
+
+            migrationBuilder.DeleteData(
+                table: "Products",
+                keyColumn: "ProductId",
+                keyValue: 9);
+
+            migrationBuilder.DeleteData(
+                table: "Products",
+                keyColumn: "ProductId",
+                keyValue: 10);
+
+            migrationBuilder.DeleteData(
+                table: "Products",
+                keyColumn: "ProductId",
+                keyValue: 11);
+
+            migrationBuilder.DeleteData(
+                table: "Products",
+                keyColumn: "ProductId",
+                keyValue: 12);
+
+            migrationBuilder.DeleteData(
+                table: "Products",
+                keyColumn: "ProductId",
+                keyValue: 13);
+
+            migrationBuilder.DeleteData(
+                table: "Products",
+                keyColumn: "ProductId",
+                keyValue: 14);
+
+            migrationBuilder.DeleteData(
+                table: "Products",
+                keyColumn: "ProductId",
+                keyValue: 15);
+
+            migrationBuilder.DeleteData(
+                table: "Categories",
+                keyColumn: "CategoryId",
+                keyValue: 6);
+
+            migrationBuilder.DeleteData(
+                table: "Categories",
+                keyColumn: "CategoryId",
+                keyValue: 7);
+
+            migrationBuilder.DeleteData(
+                table: "Categories",
+                keyColumn: "CategoryId",
+                keyValue: 8);
+
+            migrationBuilder.DeleteData(
+                table: "Categories",
+                keyColumn: "CategoryId",
+                keyValue: 9);
+
+            migrationBuilder.DeleteData(
+                table: "Categories",
+                keyColumn: "CategoryId",
+                keyValue: 10);
+
+            migrationBuilder.DeleteData(
+                table: "Categories",
+                keyColumn: "CategoryId",
+                keyValue: 11);
+
+            migrationBuilder.DeleteData(
+                table: "Categories",
+                keyColumn: "CategoryId",
+                keyValue: 12);
+
+            migrationBuilder.DeleteData(
+                table: "Categories",
+                keyColumn: "CategoryId",
+                keyValue: 13);
+
+            migrationBuilder.DeleteData(
+                table: "Categories",
+                keyColumn: "CategoryId",
+                keyValue: 14);
+
+            migrationBuilder.DeleteData(
+                table: "Categories",
+                keyColumn: "CategoryId",
+                keyValue: 15);
         }
     }
 }

@@ -12,8 +12,8 @@ using MiniSupermarket.API.Data;
 namespace MiniSupermarket.API.Migrations
 {
     [DbContext(typeof(SupermarketDbContext))]
-    [Migration("20261219075851_InitialCreateDatabase")]
-    partial class InitialCreateDatabase
+    [Migration("20261219083638_AddBuoi4UsersOrdersAndProductsSeed")]
+    partial class AddBuoi4UsersOrdersAndProductsSeed
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)
