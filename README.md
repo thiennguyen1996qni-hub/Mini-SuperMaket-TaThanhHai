@@ -64,7 +64,7 @@ Cơ sở dữ liệu **`TaThanhHaiMiniSupermarketDb`** được quản lý hoàn
 2. **`Categories`:** 15 nhóm hàng hóa siêu thị mồi ban đầu.
 3. **`Products`:** 15 sản phẩm mẫu có mã vạch `8938501000001` → `8938501000015` liên kết khóa ngoại với `Categories`.
 4. **`Customers`:** 15 khách hàng thân thiết mẫu, hạng thẻ (`Chuẩn`, `Bạc`, `Vàng`, `Bạch Kim`) và tự động cộng điểm tích lũy khi thanh toán POS.
-5. **`Orders` & `OrderDetails`:** Lưu hóa đơn bán hàng tại quầy POS (3 hóa đơn mẫu), tự động trừ tồn kho `StockQuantity` và tổng hợp dữ liệu thời gian thực cho `FormQuickReport`.
+5. **`Orders` & `OrderDetails`:** Lưu hóa đơn bán hàng tại quầy POS (15 hóa đơn & 15 chi tiết hóa đơn mẫu), tự động trừ tồn kho `StockQuantity` và tổng hợp dữ liệu thời gian thực cho `FormQuickReport`.
 
 **Lịch sử Migrations:**
 * `InitialCreateDatabase`: Tạo bảng `Categories`, `Products` & seed 5 nhóm hàng ban đầu (Buổi 3).

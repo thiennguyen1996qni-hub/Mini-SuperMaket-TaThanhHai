@@ -54,23 +54,23 @@ namespace MiniSupermarket.API.Data
                 new Category { CategoryId = 15, CategoryName = "Văn phòng phẩm tiện ích", Description = "Pin tiểu, bút viết, sổ tay, băng keo" }
             );
 
-            // 2. Nạp sẵn 15 khách hàng thân thiết vào bảng Customers (có địa chỉ số nhà, đường, phường, quận cụ thể)
+            // 2. Nạp sẵn 15 khách hàng thân thiết vào bảng Customers (Số nhà, Đường, Phường, TP. HCM)
             modelBuilder.Entity<Customer>().HasData(
-                new Customer { CustomerId = 1, CustomerName = "Nguyễn Văn A", PhoneNumber = "0901122334", Address = "125 Lê Lợi, P. Bến Thành, Quận 1, TP. HCM", MembershipRank = "Vàng", RewardPoints = 150 },
-                new Customer { CustomerId = 2, CustomerName = "Trần Thị B", PhoneNumber = "0918877665", Address = "88 Võ Văn Tần, P. 6, Quận 3, TP. HCM", MembershipRank = "Bạc", RewardPoints = 50 },
-                new Customer { CustomerId = 3, CustomerName = "Lê Văn C", PhoneNumber = "0983344556", Address = "210 Quang Trung, P. 10, Quận Gò Vấp, TP. HCM", MembershipRank = "Chuẩn", RewardPoints = 10 },
-                new Customer { CustomerId = 4, CustomerName = "Phạm Hồng Nhung", PhoneNumber = "0988456789", Address = "45 Điện Biên Phủ, P. 15, Quận Bình Thạnh, TP. HCM", MembershipRank = "Bạch Kim", RewardPoints = 520 },
-                new Customer { CustomerId = 5, CustomerName = "Võ Thành Nam", PhoneNumber = "0909567890", Address = "162 Phan Xích Long, P. 2, Quận Phú Nhuận, TP. HCM", MembershipRank = "Bạc", RewardPoints = 80 },
-                new Customer { CustomerId = 6, CustomerName = "Đặng Minh Tuấn", PhoneNumber = "0932111222", Address = "74 Võ Văn Ngân, P. Bình Thọ, TP. Thủ Đức, TP. HCM", MembershipRank = "Vàng", RewardPoints = 210 },
-                new Customer { CustomerId = 7, CustomerName = "Hoàng Thanh Thảo", PhoneNumber = "0945222333", Address = "19 Nguyễn Thị Thập, P. Tân Phú, Quận 7, TP. HCM", MembershipRank = "Chuẩn", RewardPoints = 25 },
-                new Customer { CustomerId = 8, CustomerName = "Bùi Quốc Bảo", PhoneNumber = "0977333444", Address = "312 Cộng Hòa, P. 13, Quận Tân Bình, TP. HCM", MembershipRank = "Bạc", RewardPoints = 95 },
-                new Customer { CustomerId = 9, CustomerName = "Ngô Thị Mai Hương", PhoneNumber = "0968444555", Address = "425 Đường 3 Tháng 2, P. 12, Quận 10, TP. HCM", MembershipRank = "Vàng", RewardPoints = 310 },
-                new Customer { CustomerId = 10, CustomerName = "Dương Gia Huy", PhoneNumber = "0912555666", Address = "108 Nguyễn Trãi, P. 3, Quận 5, TP. HCM", MembershipRank = "Chuẩn", RewardPoints = 15 },
-                new Customer { CustomerId = 11, CustomerName = "Lý Thu Trang", PhoneNumber = "0903666777", Address = "24 Nguyễn Ảnh Thủ, P. Trung Mỹ Tây, Quận 12, TP. HCM", MembershipRank = "Bạch Kim", RewardPoints = 640 },
-                new Customer { CustomerId = 12, CustomerName = "Trương Hoàng Phúc", PhoneNumber = "0938777888", Address = "278 Lũy Bán Bích, P. Hòa Thạnh, Quận Tân Phú, TP. HCM", MembershipRank = "Bạc", RewardPoints = 70 },
-                new Customer { CustomerId = 13, CustomerName = "Hồ Ngọc Lan", PhoneNumber = "0989888999", Address = "514 Tên Lửa, P. Bình Trị Đông B, Quận Bình Tân, TP. HCM", MembershipRank = "Chuẩn", RewardPoints = 30 },
-                new Customer { CustomerId = 14, CustomerName = "Đỗ Quang Vinh", PhoneNumber = "0907999000", Address = "63 Hoàng Diệu, P. 13, Quận 4, TP. HCM", MembershipRank = "Vàng", RewardPoints = 185 },
-                new Customer { CustomerId = 15, CustomerName = "Mai Phương Thúy", PhoneNumber = "0919000111", Address = "184 Lạc Long Quân, P. 3, Quận 11, TP. HCM", MembershipRank = "Bạc", RewardPoints = 110 }
+                new Customer { CustomerId = 1, CustomerName = "Nguyễn Văn A", PhoneNumber = "0901122334", Address = "125 Lê Lợi, Phường Bến Thành, TP. HCM", MembershipRank = "Vàng", RewardPoints = 150 },
+                new Customer { CustomerId = 2, CustomerName = "Trần Thị B", PhoneNumber = "0918877665", Address = "88 Võ Văn Tần, Phường Xuân Hòa, TP. HCM", MembershipRank = "Bạc", RewardPoints = 50 },
+                new Customer { CustomerId = 3, CustomerName = "Lê Văn C", PhoneNumber = "0983344556", Address = "210 Quang Trung, Phường Gò Vấp, TP. HCM", MembershipRank = "Chuẩn", RewardPoints = 10 },
+                new Customer { CustomerId = 4, CustomerName = "Phạm Hồng Nhung", PhoneNumber = "0988456789", Address = "45 Điện Biên Phủ, Phường Gia Định, TP. HCM", MembershipRank = "Bạch Kim", RewardPoints = 520 },
+                new Customer { CustomerId = 5, CustomerName = "Võ Thành Nam", PhoneNumber = "0909567890", Address = "162 Phan Xích Long, Phường Cầu Kiệu, TP. HCM", MembershipRank = "Bạc", RewardPoints = 80 },
+                new Customer { CustomerId = 6, CustomerName = "Đặng Minh Tuấn", PhoneNumber = "0932111222", Address = "74 Võ Văn Ngân, Phường Thủ Đức, TP. HCM", MembershipRank = "Vàng", RewardPoints = 210 },
+                new Customer { CustomerId = 7, CustomerName = "Hoàng Thanh Thảo", PhoneNumber = "0945222333", Address = "19 Nguyễn Thị Thập, Phường Tân Mỹ, TP. HCM", MembershipRank = "Chuẩn", RewardPoints = 25 },
+                new Customer { CustomerId = 8, CustomerName = "Bùi Quốc Bảo", PhoneNumber = "0977333444", Address = "312 Cộng Hòa, Phường Tân Bình, TP. HCM", MembershipRank = "Bạc", RewardPoints = 95 },
+                new Customer { CustomerId = 9, CustomerName = "Ngô Thị Mai Hương", PhoneNumber = "0968444555", Address = "425 Đường 3 Tháng 2, Phường Diên Hồng, TP. HCM", MembershipRank = "Vàng", RewardPoints = 310 },
+                new Customer { CustomerId = 10, CustomerName = "Dương Gia Huy", PhoneNumber = "0912555666", Address = "108 Nguyễn Trãi, Phường Chợ Quán, TP. HCM", MembershipRank = "Chuẩn", RewardPoints = 15 },
+                new Customer { CustomerId = 11, CustomerName = "Lý Thu Trang", PhoneNumber = "0903666777", Address = "24 Nguyễn Ảnh Thủ, Phường Trung Mỹ Tây, TP. HCM", MembershipRank = "Bạch Kim", RewardPoints = 640 },
+                new Customer { CustomerId = 12, CustomerName = "Trương Hoàng Phúc", PhoneNumber = "0938777888", Address = "278 Lũy Bán Bích, Phường Phú Thạnh, TP. HCM", MembershipRank = "Bạc", RewardPoints = 70 },
+                new Customer { CustomerId = 13, CustomerName = "Hồ Ngọc Lan", PhoneNumber = "0989888999", Address = "514 Tên Lửa, Phường Bình Trị Đông, TP. HCM", MembershipRank = "Chuẩn", RewardPoints = 30 },
+                new Customer { CustomerId = 14, CustomerName = "Đỗ Quang Vinh", PhoneNumber = "0907999000", Address = "63 Hoàng Diệu, Phường Xóm Chiếu, TP. HCM", MembershipRank = "Vàng", RewardPoints = 185 },
+                new Customer { CustomerId = 15, CustomerName = "Mai Phương Thúy", PhoneNumber = "0919000111", Address = "184 Lạc Long Quân, Phường Hòa Bình, TP. HCM", MembershipRank = "Bạc", RewardPoints = 110 }
             );
 
             // 3. Nạp sẵn bộ 15 tài khoản phân quyền 3 vai trò Admin / Cashier / Warehouse vào bảng Users
@@ -111,19 +111,41 @@ namespace MiniSupermarket.API.Data
                 new Product { ProductId = 15, Barcode = "8938501000015", ProductName = "Vỉ 4 viên Pin Kiềm Energizer Max AA", Price = 58000m, StockQuantity = 100, CategoryId = 15 }
             );
 
-            // 5. Nạp sẵn hóa đơn mẫu vào Orders & OrderDetails
+            // 5. Nạp sẵn 15 hóa đơn mẫu vào Orders & 15 dòng chi tiết vào OrderDetails (đồng bộ 15 dòng toàn bộ 6 bảng)
             modelBuilder.Entity<Order>().HasData(
-                new Order { OrderId = 1, OrderDate = new DateTime(2026, 12, 19, 9, 15, 0), CashierUsername = "cashier01", CustomerId = 1, TotalAmount = 222000m },
-                new Order { OrderId = 2, OrderDate = new DateTime(2026, 12, 19, 10, 30, 0), CashierUsername = "cashier02", CustomerId = 4, TotalAmount = 384000m },
-                new Order { OrderId = 3, OrderDate = new DateTime(2026, 12, 19, 13, 45, 0), CashierUsername = "cashier01", CustomerId = 6, TotalAmount = 136000m }
+                new Order { OrderId = 1, OrderDate = new DateTime(2026, 12, 19, 8, 15, 0), CashierUsername = "cashier01", CustomerId = 1, TotalAmount = 37000m },
+                new Order { OrderId = 2, OrderDate = new DateTime(2026, 12, 19, 8, 40, 0), CashierUsername = "cashier02", CustomerId = 2, TotalAmount = 50000m },
+                new Order { OrderId = 3, OrderDate = new DateTime(2026, 12, 19, 9, 5, 0), CashierUsername = "cashier03", CustomerId = 3, TotalAmount = 102000m },
+                new Order { OrderId = 4, OrderDate = new DateTime(2026, 12, 19, 9, 30, 0), CashierUsername = "cashier01", CustomerId = 4, TotalAmount = 118000m },
+                new Order { OrderId = 5, OrderDate = new DateTime(2026, 12, 19, 10, 0, 0), CashierUsername = "cashier04", CustomerId = 5, TotalAmount = 84000m },
+                new Order { OrderId = 6, OrderDate = new DateTime(2026, 12, 19, 10, 25, 0), CashierUsername = "cashier02", CustomerId = 6, TotalAmount = 185000m },
+                new Order { OrderId = 7, OrderDate = new DateTime(2026, 12, 19, 10, 50, 0), CashierUsername = "cashier05", CustomerId = 7, TotalAmount = 108000m },
+                new Order { OrderId = 8, OrderDate = new DateTime(2026, 12, 19, 11, 15, 0), CashierUsername = "cashier03", CustomerId = 8, TotalAmount = 96000m },
+                new Order { OrderId = 9, OrderDate = new DateTime(2026, 12, 19, 11, 45, 0), CashierUsername = "cashier06", CustomerId = 9, TotalAmount = 136000m },
+                new Order { OrderId = 10, OrderDate = new DateTime(2026, 12, 19, 12, 30, 0), CashierUsername = "cashier01", CustomerId = 10, TotalAmount = 169000m },
+                new Order { OrderId = 11, OrderDate = new DateTime(2026, 12, 19, 13, 10, 0), CashierUsername = "cashier04", CustomerId = 11, TotalAmount = 215000m },
+                new Order { OrderId = 12, OrderDate = new DateTime(2026, 12, 19, 13, 45, 0), CashierUsername = "cashier02", CustomerId = 12, TotalAmount = 158000m },
+                new Order { OrderId = 13, OrderDate = new DateTime(2026, 12, 19, 14, 20, 0), CashierUsername = "cashier05", CustomerId = 13, TotalAmount = 265000m },
+                new Order { OrderId = 14, OrderDate = new DateTime(2026, 12, 19, 14, 55, 0), CashierUsername = "cashier06", CustomerId = 14, TotalAmount = 270000m },
+                new Order { OrderId = 15, OrderDate = new DateTime(2026, 12, 19, 15, 30, 0), CashierUsername = "cashier03", CustomerId = 15, TotalAmount = 174000m }
             );
 
             modelBuilder.Entity<OrderDetail>().HasData(
                 new OrderDetail { OrderDetailId = 1, OrderId = 1, ProductId = 1, Quantity = 2, UnitPrice = 18500m },
-                new OrderDetail { OrderDetailId = 2, OrderId = 1, ProductId = 6, Quantity = 1, UnitPrice = 185000m },
-                new OrderDetail { OrderDetailId = 3, OrderId = 2, ProductId = 10, Quantity = 1, UnitPrice = 169000m },
-                new OrderDetail { OrderDetailId = 4, OrderId = 2, ProductId = 11, Quantity = 1, UnitPrice = 215000m },
-                new OrderDetail { OrderDetailId = 5, OrderId = 3, ProductId = 9, Quantity = 2, UnitPrice = 68000m }
+                new OrderDetail { OrderDetailId = 2, OrderId = 2, ProductId = 2, Quantity = 5, UnitPrice = 10000m },
+                new OrderDetail { OrderDetailId = 3, OrderId = 3, ProductId = 3, Quantity = 3, UnitPrice = 34000m },
+                new OrderDetail { OrderDetailId = 4, OrderId = 4, ProductId = 4, Quantity = 1, UnitPrice = 118000m },
+                new OrderDetail { OrderDetailId = 5, OrderId = 5, ProductId = 5, Quantity = 2, UnitPrice = 42000m },
+                new OrderDetail { OrderDetailId = 6, OrderId = 6, ProductId = 6, Quantity = 1, UnitPrice = 185000m },
+                new OrderDetail { OrderDetailId = 7, OrderId = 7, ProductId = 7, Quantity = 2, UnitPrice = 54000m },
+                new OrderDetail { OrderDetailId = 8, OrderId = 8, ProductId = 8, Quantity = 3, UnitPrice = 32000m },
+                new OrderDetail { OrderDetailId = 9, OrderId = 9, ProductId = 9, Quantity = 2, UnitPrice = 68000m },
+                new OrderDetail { OrderDetailId = 10, OrderId = 10, ProductId = 10, Quantity = 1, UnitPrice = 169000m },
+                new OrderDetail { OrderDetailId = 11, OrderId = 11, ProductId = 11, Quantity = 1, UnitPrice = 215000m },
+                new OrderDetail { OrderDetailId = 12, OrderId = 12, ProductId = 12, Quantity = 2, UnitPrice = 79000m },
+                new OrderDetail { OrderDetailId = 13, OrderId = 13, ProductId = 13, Quantity = 1, UnitPrice = 265000m },
+                new OrderDetail { OrderDetailId = 14, OrderId = 14, ProductId = 14, Quantity = 2, UnitPrice = 135000m },
+                new OrderDetail { OrderDetailId = 15, OrderId = 15, ProductId = 15, Quantity = 3, UnitPrice = 58000m }
             );
         }
     }

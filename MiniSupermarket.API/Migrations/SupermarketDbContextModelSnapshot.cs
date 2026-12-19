@@ -178,7 +178,7 @@ namespace MiniSupermarket.API.Migrations
                         new
                         {
                             CustomerId = 1,
-                            Address = "125 Lê Lợi, P. Bến Thành, Quận 1, TP. HCM",
+                            Address = "125 Lê Lợi, Phường Bến Thành, TP. HCM",
                             CustomerName = "Nguyễn Văn A",
                             MembershipRank = "Vàng",
                             PhoneNumber = "0901122334",
@@ -187,7 +187,7 @@ namespace MiniSupermarket.API.Migrations
                         new
                         {
                             CustomerId = 2,
-                            Address = "88 Võ Văn Tần, P. 6, Quận 3, TP. HCM",
+                            Address = "88 Võ Văn Tần, Phường Xuân Hòa, TP. HCM",
                             CustomerName = "Trần Thị B",
                             MembershipRank = "Bạc",
                             PhoneNumber = "0918877665",
@@ -196,7 +196,7 @@ namespace MiniSupermarket.API.Migrations
                         new
                         {
                             CustomerId = 3,
-                            Address = "210 Quang Trung, P. 10, Quận Gò Vấp, TP. HCM",
+                            Address = "210 Quang Trung, Phường Gò Vấp, TP. HCM",
                             CustomerName = "Lê Văn C",
                             MembershipRank = "Chuẩn",
                             PhoneNumber = "0983344556",
@@ -205,7 +205,7 @@ namespace MiniSupermarket.API.Migrations
                         new
                         {
                             CustomerId = 4,
-                            Address = "45 Điện Biên Phủ, P. 15, Quận Bình Thạnh, TP. HCM",
+                            Address = "45 Điện Biên Phủ, Phường Gia Định, TP. HCM",
                             CustomerName = "Phạm Hồng Nhung",
                             MembershipRank = "Bạch Kim",
                             PhoneNumber = "0988456789",
@@ -214,7 +214,7 @@ namespace MiniSupermarket.API.Migrations
                         new
                         {
                             CustomerId = 5,
-                            Address = "162 Phan Xích Long, P. 2, Quận Phú Nhuận, TP. HCM",
+                            Address = "162 Phan Xích Long, Phường Cầu Kiệu, TP. HCM",
                             CustomerName = "Võ Thành Nam",
                             MembershipRank = "Bạc",
                             PhoneNumber = "0909567890",
@@ -223,7 +223,7 @@ namespace MiniSupermarket.API.Migrations
                         new
                         {
                             CustomerId = 6,
-                            Address = "74 Võ Văn Ngân, P. Bình Thọ, TP. Thủ Đức, TP. HCM",
+                            Address = "74 Võ Văn Ngân, Phường Thủ Đức, TP. HCM",
                             CustomerName = "Đặng Minh Tuấn",
                             MembershipRank = "Vàng",
                             PhoneNumber = "0932111222",
@@ -232,7 +232,7 @@ namespace MiniSupermarket.API.Migrations
                         new
                         {
                             CustomerId = 7,
-                            Address = "19 Nguyễn Thị Thập, P. Tân Phú, Quận 7, TP. HCM",
+                            Address = "19 Nguyễn Thị Thập, Phường Tân Mỹ, TP. HCM",
                             CustomerName = "Hoàng Thanh Thảo",
                             MembershipRank = "Chuẩn",
                             PhoneNumber = "0945222333",
@@ -241,7 +241,7 @@ namespace MiniSupermarket.API.Migrations
                         new
                         {
                             CustomerId = 8,
-                            Address = "312 Cộng Hòa, P. 13, Quận Tân Bình, TP. HCM",
+                            Address = "312 Cộng Hòa, Phường Tân Bình, TP. HCM",
                             CustomerName = "Bùi Quốc Bảo",
                             MembershipRank = "Bạc",
                             PhoneNumber = "0977333444",
@@ -250,7 +250,7 @@ namespace MiniSupermarket.API.Migrations
                         new
                         {
                             CustomerId = 9,
-                            Address = "425 Đường 3 Tháng 2, P. 12, Quận 10, TP. HCM",
+                            Address = "425 Đường 3 Tháng 2, Phường Diên Hồng, TP. HCM",
                             CustomerName = "Ngô Thị Mai Hương",
                             MembershipRank = "Vàng",
                             PhoneNumber = "0968444555",
@@ -259,7 +259,7 @@ namespace MiniSupermarket.API.Migrations
                         new
                         {
                             CustomerId = 10,
-                            Address = "108 Nguyễn Trãi, P. 3, Quận 5, TP. HCM",
+                            Address = "108 Nguyễn Trãi, Phường Chợ Quán, TP. HCM",
                             CustomerName = "Dương Gia Huy",
                             MembershipRank = "Chuẩn",
                             PhoneNumber = "0912555666",
@@ -268,7 +268,7 @@ namespace MiniSupermarket.API.Migrations
                         new
                         {
                             CustomerId = 11,
-                            Address = "24 Nguyễn Ảnh Thủ, P. Trung Mỹ Tây, Quận 12, TP. HCM",
+                            Address = "24 Nguyễn Ảnh Thủ, Phường Trung Mỹ Tây, TP. HCM",
                             CustomerName = "Lý Thu Trang",
                             MembershipRank = "Bạch Kim",
                             PhoneNumber = "0903666777",
@@ -277,7 +277,7 @@ namespace MiniSupermarket.API.Migrations
                         new
                         {
                             CustomerId = 12,
-                            Address = "278 Lũy Bán Bích, P. Hòa Thạnh, Quận Tân Phú, TP. HCM",
+                            Address = "278 Lũy Bán Bích, Phường Phú Thạnh, TP. HCM",
                             CustomerName = "Trương Hoàng Phúc",
                             MembershipRank = "Bạc",
                             PhoneNumber = "0938777888",
@@ -286,7 +286,7 @@ namespace MiniSupermarket.API.Migrations
                         new
                         {
                             CustomerId = 13,
-                            Address = "514 Tên Lửa, P. Bình Trị Đông B, Quận Bình Tân, TP. HCM",
+                            Address = "514 Tên Lửa, Phường Bình Trị Đông, TP. HCM",
                             CustomerName = "Hồ Ngọc Lan",
                             MembershipRank = "Chuẩn",
                             PhoneNumber = "0989888999",
@@ -295,7 +295,7 @@ namespace MiniSupermarket.API.Migrations
                         new
                         {
                             CustomerId = 14,
-                            Address = "63 Hoàng Diệu, P. 13, Quận 4, TP. HCM",
+                            Address = "63 Hoàng Diệu, Phường Xóm Chiếu, TP. HCM",
                             CustomerName = "Đỗ Quang Vinh",
                             MembershipRank = "Vàng",
                             PhoneNumber = "0907999000",
@@ -304,7 +304,7 @@ namespace MiniSupermarket.API.Migrations
                         new
                         {
                             CustomerId = 15,
-                            Address = "184 Lạc Long Quân, P. 3, Quận 11, TP. HCM",
+                            Address = "184 Lạc Long Quân, Phường Hòa Bình, TP. HCM",
                             CustomerName = "Mai Phương Thúy",
                             MembershipRank = "Bạc",
                             PhoneNumber = "0919000111",
@@ -346,24 +346,120 @@ namespace MiniSupermarket.API.Migrations
                             OrderId = 1,
                             CashierUsername = "cashier01",
                             CustomerId = 1,
-                            OrderDate = new DateTime(2026, 12, 19, 9, 15, 0, 0, DateTimeKind.Unspecified),
-                            TotalAmount = 222000m
+                            OrderDate = new DateTime(2026, 12, 19, 8, 15, 0, 0, DateTimeKind.Unspecified),
+                            TotalAmount = 37000m
                         },
                         new
                         {
                             OrderId = 2,
                             CashierUsername = "cashier02",
-                            CustomerId = 4,
-                            OrderDate = new DateTime(2026, 12, 19, 10, 30, 0, 0, DateTimeKind.Unspecified),
-                            TotalAmount = 384000m
+                            CustomerId = 2,
+                            OrderDate = new DateTime(2026, 12, 19, 8, 40, 0, 0, DateTimeKind.Unspecified),
+                            TotalAmount = 50000m
                         },
                         new
                         {
                             OrderId = 3,
+                            CashierUsername = "cashier03",
+                            CustomerId = 3,
+                            OrderDate = new DateTime(2026, 12, 19, 9, 5, 0, 0, DateTimeKind.Unspecified),
+                            TotalAmount = 102000m
+                        },
+                        new
+                        {
+                            OrderId = 4,
                             CashierUsername = "cashier01",
+                            CustomerId = 4,
+                            OrderDate = new DateTime(2026, 12, 19, 9, 30, 0, 0, DateTimeKind.Unspecified),
+                            TotalAmount = 118000m
+                        },
+                        new
+                        {
+                            OrderId = 5,
+                            CashierUsername = "cashier04",
+                            CustomerId = 5,
+                            OrderDate = new DateTime(2026, 12, 19, 10, 0, 0, 0, DateTimeKind.Unspecified),
+                            TotalAmount = 84000m
+                        },
+                        new
+                        {
+                            OrderId = 6,
+                            CashierUsername = "cashier02",
                             CustomerId = 6,
-                            OrderDate = new DateTime(2026, 12, 19, 13, 45, 0, 0, DateTimeKind.Unspecified),
+                            OrderDate = new DateTime(2026, 12, 19, 10, 25, 0, 0, DateTimeKind.Unspecified),
+                            TotalAmount = 185000m
+                        },
+                        new
+                        {
+                            OrderId = 7,
+                            CashierUsername = "cashier05",
+                            CustomerId = 7,
+                            OrderDate = new DateTime(2026, 12, 19, 10, 50, 0, 0, DateTimeKind.Unspecified),
+                            TotalAmount = 108000m
+                        },
+                        new
+                        {
+                            OrderId = 8,
+                            CashierUsername = "cashier03",
+                            CustomerId = 8,
+                            OrderDate = new DateTime(2026, 12, 19, 11, 15, 0, 0, DateTimeKind.Unspecified),
+                            TotalAmount = 96000m
+                        },
+                        new
+                        {
+                            OrderId = 9,
+                            CashierUsername = "cashier06",
+                            CustomerId = 9,
+                            OrderDate = new DateTime(2026, 12, 19, 11, 45, 0, 0, DateTimeKind.Unspecified),
                             TotalAmount = 136000m
+                        },
+                        new
+                        {
+                            OrderId = 10,
+                            CashierUsername = "cashier01",
+                            CustomerId = 10,
+                            OrderDate = new DateTime(2026, 12, 19, 12, 30, 0, 0, DateTimeKind.Unspecified),
+                            TotalAmount = 169000m
+                        },
+                        new
+                        {
+                            OrderId = 11,
+                            CashierUsername = "cashier04",
+                            CustomerId = 11,
+                            OrderDate = new DateTime(2026, 12, 19, 13, 10, 0, 0, DateTimeKind.Unspecified),
+                            TotalAmount = 215000m
+                        },
+                        new
+                        {
+                            OrderId = 12,
+                            CashierUsername = "cashier02",
+                            CustomerId = 12,
+                            OrderDate = new DateTime(2026, 12, 19, 13, 45, 0, 0, DateTimeKind.Unspecified),
+                            TotalAmount = 158000m
+                        },
+                        new
+                        {
+                            OrderId = 13,
+                            CashierUsername = "cashier05",
+                            CustomerId = 13,
+                            OrderDate = new DateTime(2026, 12, 19, 14, 20, 0, 0, DateTimeKind.Unspecified),
+                            TotalAmount = 265000m
+                        },
+                        new
+                        {
+                            OrderId = 14,
+                            CashierUsername = "cashier06",
+                            CustomerId = 14,
+                            OrderDate = new DateTime(2026, 12, 19, 14, 55, 0, 0, DateTimeKind.Unspecified),
+                            TotalAmount = 270000m
+                        },
+                        new
+                        {
+                            OrderId = 15,
+                            CashierUsername = "cashier03",
+                            CustomerId = 15,
+                            OrderDate = new DateTime(2026, 12, 19, 15, 30, 0, 0, DateTimeKind.Unspecified),
+                            TotalAmount = 174000m
                         });
                 });
 
@@ -407,34 +503,114 @@ namespace MiniSupermarket.API.Migrations
                         new
                         {
                             OrderDetailId = 2,
-                            OrderId = 1,
+                            OrderId = 2,
+                            ProductId = 2,
+                            Quantity = 5,
+                            UnitPrice = 10000m
+                        },
+                        new
+                        {
+                            OrderDetailId = 3,
+                            OrderId = 3,
+                            ProductId = 3,
+                            Quantity = 3,
+                            UnitPrice = 34000m
+                        },
+                        new
+                        {
+                            OrderDetailId = 4,
+                            OrderId = 4,
+                            ProductId = 4,
+                            Quantity = 1,
+                            UnitPrice = 118000m
+                        },
+                        new
+                        {
+                            OrderDetailId = 5,
+                            OrderId = 5,
+                            ProductId = 5,
+                            Quantity = 2,
+                            UnitPrice = 42000m
+                        },
+                        new
+                        {
+                            OrderDetailId = 6,
+                            OrderId = 6,
                             ProductId = 6,
                             Quantity = 1,
                             UnitPrice = 185000m
                         },
                         new
                         {
-                            OrderDetailId = 3,
-                            OrderId = 2,
+                            OrderDetailId = 7,
+                            OrderId = 7,
+                            ProductId = 7,
+                            Quantity = 2,
+                            UnitPrice = 54000m
+                        },
+                        new
+                        {
+                            OrderDetailId = 8,
+                            OrderId = 8,
+                            ProductId = 8,
+                            Quantity = 3,
+                            UnitPrice = 32000m
+                        },
+                        new
+                        {
+                            OrderDetailId = 9,
+                            OrderId = 9,
+                            ProductId = 9,
+                            Quantity = 2,
+                            UnitPrice = 68000m
+                        },
+                        new
+                        {
+                            OrderDetailId = 10,
+                            OrderId = 10,
                             ProductId = 10,
                             Quantity = 1,
                             UnitPrice = 169000m
                         },
                         new
                         {
-                            OrderDetailId = 4,
-                            OrderId = 2,
+                            OrderDetailId = 11,
+                            OrderId = 11,
                             ProductId = 11,
                             Quantity = 1,
                             UnitPrice = 215000m
                         },
                         new
                         {
-                            OrderDetailId = 5,
-                            OrderId = 3,
-                            ProductId = 9,
+                            OrderDetailId = 12,
+                            OrderId = 12,
+                            ProductId = 12,
                             Quantity = 2,
-                            UnitPrice = 68000m
+                            UnitPrice = 79000m
+                        },
+                        new
+                        {
+                            OrderDetailId = 13,
+                            OrderId = 13,
+                            ProductId = 13,
+                            Quantity = 1,
+                            UnitPrice = 265000m
+                        },
+                        new
+                        {
+                            OrderDetailId = 14,
+                            OrderId = 14,
+                            ProductId = 14,
+                            Quantity = 2,
+                            UnitPrice = 135000m
+                        },
+                        new
+                        {
+                            OrderDetailId = 15,
+                            OrderId = 15,
+                            ProductId = 15,
+                            Quantity = 3,
+                            UnitPrice = 58000m
                         });
                 });
 
