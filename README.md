@@ -67,8 +67,9 @@ Cơ sở dữ liệu **`TaThanhHaiMiniSupermarketDb`** được quản lý hoàn
 5. **`Orders` & `OrderDetails`:** Lưu hóa đơn bán hàng tại quầy POS (3 hóa đơn mẫu), tự động trừ tồn kho `StockQuantity` và tổng hợp dữ liệu thời gian thực cho `FormQuickReport`.
 
 **Lịch sử Migrations:**
-* `InitialCreateDatabase`: Tạo bảng `Categories`, `Products` & seed 5 nhóm hàng.
-* `AddBuoi4UsersOrdersAndProductsSeed`: Tạo bảng `Users`, `Orders`, `OrderDetails` & seed 15 tài khoản phân quyền + 10 sản phẩm có mã vạch.
+* `InitialCreateDatabase`: Tạo bảng `Categories`, `Products` & seed 5 nhóm hàng ban đầu (Buổi 3).
+* `AddCustomersTable`: Tạo bảng `Customers` & seed 3 khách hàng mẫu (Bài tập mở rộng Buổi 3).
+* `AddBuoi4UsersOrdersAndProductsSeed`: Tạo bảng `Users`, `Orders`, `OrderDetails` & hoàn thiện seed 15 dòng dữ liệu mẫu cho `Users`, `Categories`, `Products`, `Customers` cùng 3 hóa đơn mẫu (Buổi 4).
 
 ---
 
